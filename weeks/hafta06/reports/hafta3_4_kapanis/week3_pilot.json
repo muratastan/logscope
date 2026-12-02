@@ -1,0 +1,23 @@
+{
+  "status": "PILOT_ONLY",
+  "passed": false,
+  "pilot_integrity_passed": true,
+  "integrity": {
+    "passed": true,
+    "checks": {
+      "all_8_scenarios_with_5_seeds": true,
+      "all_capture_files_valid": true,
+      "all_capture_files_sha256_present_and_matching": true,
+      "at_least_120000_declared_http_rows": true
+    },
+    "run_count": 8,
+    "valid_run_count": 8,
+    "total_verified_capture_rows": 15856,
+    "seed_count": 1,
+    "issues": [],
+    "provenance_limit": "Integrity verification only; original Locust CSV reports, local server logs and collection metadata must be retained to substantiate live HTTP execution."
+  },
+  "capture_dir": "C:\\Users\\monster\\Desktop\\LogScope_Tam_VSCode_\\reports\\hafta3_4_kapanis\\pilot_2m_u2",
+  "scope": "8 x 2 minutes, one seed. Never satisfies 120000 events/1200 windows/five seed target.",
+  "checked_at_utc": "2026-12-02T20:54:42.882203+00:00"
+}

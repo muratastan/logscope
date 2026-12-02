@@ -1,0 +1,12 @@
+{
+  "api_before_dashboard_cache": {
+    "requests": 300,
+    "p95_ms": 818.4858606000831,
+    "verified": true
+  },
+  "api_benchmark": {
+    "requests": 1200,
+    "p95_ms": 222.63003354992173,
+    "verified": true
+  }
+}

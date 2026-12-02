@@ -1,0 +1,59 @@
+{
+  "source": "EXTERNAL_SOURCE_USER_SUPPLIED_NOT_INDEPENDENTLY_AUTHENTICATED",
+  "input_sha256": {
+    "events": "11b3a8aaf25c016f8129f3eaa01e3ae2651a0c553a2add7268694ac3e80d27ad",
+    "labels": "f33714847da846de6559f46b1abc9cae939af348947e9a6911e1db55f459443e"
+  },
+  "events": 212623,
+  "observed_minutes": 20272,
+  "cross_split_sessions": 5,
+  "excluded_crossing_windows": 67,
+  "traffic_seeds": [],
+  "minute_label_rule": "any externally labeled anomalous event",
+  "features": [
+    "route_freq",
+    "bytes",
+    "path_len",
+    "depth",
+    "query_len",
+    "has_query",
+    "seg_max",
+    "seg_mean",
+    "path_entropy",
+    "query_entropy",
+    "digit_ratio",
+    "alpha_ratio",
+    "other_ratio",
+    "distinct_ratio",
+    "param_count",
+    "size_missing",
+    "size_depth_freq",
+    "size_path_freq",
+    "path_query_freq",
+    "structure_freq",
+    "client_count",
+    "client_unique",
+    "client_rarity_mean",
+    "client_rarity_min",
+    "client_size_min",
+    "client_size_max",
+    "client_path_max",
+    "minute_count",
+    "minute_unique"
+  ],
+  "weak_labels": "event-level YAML-derived training labels; generic structural and client-minute features; no exact signatures or IDs",
+  "test_status": "previously exposed retrospective test; not independent",
+  "seeds": [
+    42,
+    11,
+    23,
+    71,
+    97
+  ],
+  "selection": "first-seed validation grid, frozen hyperparameters for subsequent seeds; threshold by validation F1 <=5% FPR; minute max pooling",
+  "minute_counts": {
+    "train": 12159,
+    "validation": 4003,
+    "test": 4043
+  }
+}

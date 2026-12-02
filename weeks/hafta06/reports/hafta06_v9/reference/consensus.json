@@ -1,0 +1,20 @@
+{
+  "tn": 2580,
+  "fp": 57,
+  "fn": 15,
+  "tp": 5164,
+  "n": 7816,
+  "f1": 0.9930769230769231,
+  "fpr": 0.02161547212741752,
+  "recall": 0.9971036879706507,
+  "precision": 0.9890825512353956,
+  "both_targets": true,
+  "rule": "unanimous 5/5 original validation-calibrated predictions; no new threshold",
+  "verification": {
+    "predictions": 156320,
+    "model_seed_tests": 20,
+    "calibration_trials": 600,
+    "both_targets": 4,
+    "recomputed": true
+  }
+}

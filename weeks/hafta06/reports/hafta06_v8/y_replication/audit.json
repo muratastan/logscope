@@ -1,0 +1,71 @@
+{
+  "archive_sha256": "179cd14641f269ae938bd7e639902367e0ce7779f8c00bb7d252a79a6b018e34",
+  "source_provenance": "Organization Y original archive verified MD5; four smallest complete virtual hosts; adapted YAML weak labels; local chronological 60/20/20 replication, exploratory",
+  "observed_minutes": 39076,
+  "events": 321502,
+  "minute_class_counts": [
+    22008,
+    17068
+  ],
+  "warning": "Source identity, independence and labels must be independently verified. A new hash does not prove a new source.",
+  "folds": [
+    {
+      "fold": 1,
+      "ranges": {
+        "train": [
+          "2025-03-15T15:29:00+00:00",
+          "2025-04-20T03:50:00+00:00"
+        ],
+        "calibration": [
+          "2025-04-20T03:51:00+00:00",
+          "2025-04-25T14:05:00+00:00"
+        ],
+        "diagnostic": [
+          "2025-04-25T14:06:00+00:00",
+          "2025-05-01T00:21:00+00:00"
+        ]
+      },
+      "positive_minutes": {
+        "train": 6635,
+        "calibration": 5254,
+        "diagnostic": 5179
+      },
+      "patterns": 4,
+      "sequence_coverage": 0.9998720573183214
+    }
+  ],
+  "feature_names": [
+    "bytes",
+    "path_len",
+    "depth",
+    "query_len",
+    "has_query",
+    "seg_max",
+    "seg_mean",
+    "path_entropy",
+    "query_entropy",
+    "digit_ratio",
+    "alpha_ratio",
+    "other_ratio",
+    "distinct_ratio",
+    "param_count",
+    "size_missing",
+    "target_len",
+    "unique_segments",
+    "punct_path",
+    "path_transitions",
+    "query_transitions",
+    "decoding_length_delta",
+    "uppercase_ratio",
+    "max_shape_run",
+    "trailing_slash"
+  ],
+  "seed": 42,
+  "limitations": [
+    "External chronological evaluation conditional on verified input provenance and labels.",
+    "Calibration selects candidate and threshold separately in each fold. Original X final 20% not evaluated.",
+    "Normal branch uses weak normal-minute labels, inferred client histories split-isolated; shared client identities across periods are not features.",
+    "L models are weak-label supervised comparators; masked path model may learn source-rule correlations; not original B2.",
+    "No exact source rule strings, method, status, raw user-agent or identifier features."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "status": "checked",
+  "suites": {
+    "reference": {
+      "models": 11,
+      "test_runs": 55,
+      "validation_trials": 1092,
+      "prediction_rows": 222365
+    },
+    "event_reference": {
+      "models": 4,
+      "test_runs": 20,
+      "validation_trials": 66,
+      "prediction_rows": 80860
+    },
+    "event_b2_reference": {
+      "models": 5,
+      "test_runs": 25,
+      "validation_trials": 870,
+      "prediction_rows": 101075
+    },
+    "profile_reference": {
+      "models": 4,
+      "test_runs": 20,
+      "validation_trials": 48,
+      "prediction_rows": 80860
+    }
+  },
+  "test_runs": 120,
+  "prediction_rows": 485160,
+  "validation_trials_logged": 2076,
+  "best_retrospective_mean_model": {
+    "suite": "event_reference",
+    "model": "L_event_ensemble",
+    "val_f1": 0.7025718028354244,
+    "val_fpr": 0.04964417876458867,
+    "f1": 0.7264447767887353,
+    "fpr": 0.041365799048418694,
+    "precision": 0.70451533123047,
+    "recall": 0.7497872340425532,
+    "min_f1": 0.7195876288659794,
+    "max_fpr": 0.042261404981808005,
+    "runs": 5,
+    "both_targets": 0
+  },
+  "any_mean_both_targets": false,
+  "any_all_five_runs_both_targets": false,
+  "caveat": "Reused test, weak YAML labels; not independent validation. Different model classes not original B2."
+}

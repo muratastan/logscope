@@ -1,0 +1,133 @@
+{
+  "status": "EXPLORATORY_PILOT_ONLY",
+  "full_acceptance_passed": false,
+  "model": "Original reference B0-B2, seed 42, fitted on offline simulation; not V9 Consensus",
+  "observed_full_minutes": 8,
+  "all_scenarios_have_full_minutes": true,
+  "capture_integrity": {
+    "passed": true,
+    "checks": {
+      "all_8_scenarios_with_5_seeds": true,
+      "all_capture_files_valid": true,
+      "all_capture_files_sha256_present_and_matching": true,
+      "at_least_120000_declared_http_rows": true
+    },
+    "run_count": 8,
+    "valid_run_count": 8,
+    "total_verified_capture_rows": 15856,
+    "seed_count": 1,
+    "issues": [],
+    "provenance_limit": "Integrity verification only; original Locust CSV reports, local server logs and collection metadata must be retained to substantiate live HTTP execution."
+  },
+  "scenarios": [
+    {
+      "scenario": "normal_hourly_rise",
+      "events": 2180,
+      "observed_full_minutes": 1,
+      "excluded_boundary_minutes": 2,
+      "volume_shift_warning": true
+    },
+    {
+      "scenario": "normal_steady",
+      "events": 1125,
+      "observed_full_minutes": 1,
+      "excluded_boundary_minutes": 2,
+      "volume_shift_warning": true
+    },
+    {
+      "scenario": "normal_campaign",
+      "events": 2532,
+      "observed_full_minutes": 1,
+      "excluded_boundary_minutes": 2,
+      "volume_shift_warning": true
+    },
+    {
+      "scenario": "anomaly_latency",
+      "events": 361,
+      "observed_full_minutes": 1,
+      "excluded_boundary_minutes": 2,
+      "volume_shift_warning": true
+    },
+    {
+      "scenario": "normal_route_mix",
+      "events": 1128,
+      "observed_full_minutes": 1,
+      "excluded_boundary_minutes": 2,
+      "volume_shift_warning": true
+    },
+    {
+      "scenario": "anomaly_5xx",
+      "events": 1108,
+      "observed_full_minutes": 1,
+      "excluded_boundary_minutes": 2,
+      "volume_shift_warning": true
+    },
+    {
+      "scenario": "anomaly_login_fail",
+      "events": 4212,
+      "observed_full_minutes": 1,
+      "excluded_boundary_minutes": 2,
+      "volume_shift_warning": true
+    },
+    {
+      "scenario": "anomaly_rare_route",
+      "events": 3210,
+      "observed_full_minutes": 1,
+      "excluded_boundary_minutes": 2,
+      "volume_shift_warning": true
+    }
+  ],
+  "metrics": {
+    "B0": {
+      "tn": 0,
+      "fp": 4,
+      "fn": 1,
+      "tp": 3,
+      "f1": 0.5454545454545454,
+      "fpr": 1.0,
+      "recall": 0.75
+    },
+    "B1": {
+      "tn": 0,
+      "fp": 4,
+      "fn": 0,
+      "tp": 4,
+      "f1": 0.6666666666666666,
+      "fpr": 1.0,
+      "recall": 1.0
+    },
+    "B1+D": {
+      "tn": 0,
+      "fp": 4,
+      "fn": 0,
+      "tp": 4,
+      "f1": 0.6666666666666666,
+      "fpr": 1.0,
+      "recall": 1.0
+    },
+    "B1+S": {
+      "tn": 0,
+      "fp": 4,
+      "fn": 0,
+      "tp": 4,
+      "f1": 0.6666666666666666,
+      "fpr": 1.0,
+      "recall": 1.0
+    },
+    "B2": {
+      "tn": 0,
+      "fp": 4,
+      "fn": 0,
+      "tp": 4,
+      "f1": 0.6666666666666666,
+      "fpr": 1.0,
+      "recall": 1.0
+    }
+  },
+  "limitations": [
+    "Only one traffic seed; small exploratory test; not an independent final benchmark.",
+    "Scenario labels describe controlled local conditions, not real-world attacks.",
+    "Partial boundary minutes excluded; minutes without requests are not evaluated.",
+    "Do not claim the 120000 HTTP/1200-minute/five-seed target or generalization from this pilot."
+  ]
+}

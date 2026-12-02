@@ -1,0 +1,602 @@
+{
+  "archive_md5": "b1925ff7f043c391d501cfd404e0df10",
+  "archive_sha256": "4e0aa82b126ef687a967b1086f449dd4b0aaf78774197bbc4b2082a944878dcf",
+  "model_sha256": "0bb19a390810c054cf5368c274a8db1e9c81757a325c11bdc37c90922c971604",
+  "model": "X V7 frozen portable HGB (not B2)",
+  "thresholds": {
+    "minute": 0.537505375276732,
+    "request": 0.30750965826346277
+  },
+  "selected_members": 163,
+  "smallest_hosts": 0,
+  "selected_uncompressed_bytes": 1614449700,
+  "counts": {
+    "raw_lines": 7426129,
+    "events": 7422436,
+    "positive_events": 4580732,
+    "parse_failed": 5,
+    "invalid_request": 3688
+  },
+  "label_counts_by_rule": {
+    "dir_scan": 47,
+    "bruteforce_login_web": 4577193,
+    "file_inclusion": 1711,
+    "cyberpanel_login_attempt": 359,
+    "cyberpanel_login_success": 1422
+  },
+  "vhosts": {
+    "minutes": {
+      "tn": 15245,
+      "fp": 31,
+      "fn": 29401,
+      "tp": 110,
+      "n": 44787,
+      "f1": 0.0074193983542425465,
+      "fpr": 0.002029327048965698,
+      "recall": 0.0037274236725288877,
+      "precision": 0.7801418439716312,
+      "both_targets": false
+    },
+    "requests": {
+      "tn": 2692652,
+      "fp": 1324,
+      "fn": 4578932,
+      "tp": 12,
+      "n": 7272920,
+      "f1": 5.239854332049569e-06,
+      "fpr": 0.000491466887604047,
+      "recall": 2.6206915830374865e-06,
+      "precision": 0.008982035928143712,
+      "both_targets": false
+    },
+    "start": "2025-03-15T15:29+00:00",
+    "end": "2025-05-01T00:21+00:00"
+  },
+  "all_access": {
+    "minutes": {
+      "tn": 27250,
+      "fp": 35,
+      "fn": 30047,
+      "tp": 123,
+      "n": 57455,
+      "f1": 0.00811131627538908,
+      "fpr": 0.0012827560930914422,
+      "recall": 0.004076897580377859,
+      "precision": 0.7784810126582279,
+      "both_targets": false
+    },
+    "requests": {
+      "tn": 2840316,
+      "fp": 1388,
+      "fn": 4580718,
+      "tp": 14,
+      "n": 7422436,
+      "f1": 6.1106899099851725e-06,
+      "fpr": 0.0004884393307677366,
+      "recall": 3.0562800879859376e-06,
+      "precision": 0.009985734664764621,
+      "both_targets": false
+    },
+    "start": "2023-12-14T00:31+00:00",
+    "end": "2025-05-01T00:21+00:00"
+  },
+  "by_host": {
+    "lab-sub3.sub9.domain1.com": {
+      "minutes": {
+        "tn": 22635,
+        "fp": 2,
+        "fn": 2,
+        "tp": 0,
+        "n": 22639,
+        "f1": 0.0,
+        "fpr": 8.835092989353712e-05,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 62646,
+        "fp": 8,
+        "fn": 2,
+        "tp": 0,
+        "n": 62656,
+        "f1": 0.0,
+        "fpr": 0.00012768538321575638,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "management_or_server": {
+      "minutes": {
+        "tn": 22271,
+        "fp": 18,
+        "fn": 691,
+        "tp": 2,
+        "n": 22982,
+        "f1": 0.005610098176718092,
+        "fpr": 0.0008075732424065682,
+        "recall": 0.002886002886002886,
+        "precision": 0.1,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 147664,
+        "fp": 64,
+        "fn": 1786,
+        "tp": 2,
+        "n": 149516,
+        "f1": 0.002157497303128371,
+        "fpr": 0.00043322863641286687,
+        "recall": 0.0011185682326621924,
+        "precision": 0.030303030303030304,
+        "both_targets": false
+      }
+    },
+    "sub1.domain1.com": {
+      "minutes": {
+        "tn": 3165,
+        "fp": 1,
+        "fn": 14353,
+        "tp": 5,
+        "n": 17524,
+        "f1": 0.0006961849067112225,
+        "fpr": 0.0003158559696778269,
+        "recall": 0.00034823791614430977,
+        "precision": 0.8333333333333334,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 354747,
+        "fp": 36,
+        "fn": 674995,
+        "tp": 0,
+        "n": 1029778,
+        "f1": 0.0,
+        "fpr": 0.00010147047631932758,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "sub14.domain1.com": {
+      "minutes": {
+        "tn": 4556,
+        "fp": 0,
+        "fn": 12042,
+        "tp": 1,
+        "n": 16599,
+        "f1": 0.00016605778811026238,
+        "fpr": 0.0,
+        "recall": 8.30357884248111e-05,
+        "precision": 1.0,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 79852,
+        "fp": 17,
+        "fn": 131433,
+        "tp": 0,
+        "n": 211302,
+        "f1": 0.0,
+        "fpr": 0.00021284853948340407,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "sub15.domain1.com": {
+      "minutes": {
+        "tn": 34074,
+        "fp": 22,
+        "fn": 1834,
+        "tp": 1,
+        "n": 35931,
+        "f1": 0.001076426264800861,
+        "fpr": 0.000645236977944627,
+        "recall": 0.0005449591280653951,
+        "precision": 0.043478260869565216,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 186314,
+        "fp": 301,
+        "fn": 42580,
+        "tp": 1,
+        "n": 229196,
+        "f1": 4.663852808805354e-05,
+        "fpr": 0.0016129464405326473,
+        "recall": 2.3484652779408657e-05,
+        "precision": 0.0033112582781456954,
+        "both_targets": false
+      }
+    },
+    "sub16.domain1.com": {
+      "minutes": {
+        "tn": 21792,
+        "fp": 2,
+        "fn": 12160,
+        "tp": 0,
+        "n": 33954,
+        "f1": 0.0,
+        "fpr": 9.176837661741764e-05,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 136343,
+        "fp": 13,
+        "fn": 19503,
+        "tp": 0,
+        "n": 155859,
+        "f1": 0.0,
+        "fpr": 9.533867229898207e-05,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "sub17.domain1.com": {
+      "minutes": {
+        "tn": 2145,
+        "fp": 6,
+        "fn": 13968,
+        "tp": 28,
+        "n": 16147,
+        "f1": 0.003991446899501069,
+        "fpr": 0.002789400278940028,
+        "recall": 0.002000571591883395,
+        "precision": 0.8235294117647058,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 207035,
+        "fp": 176,
+        "fn": 1558836,
+        "tp": 0,
+        "n": 1766047,
+        "f1": 0.0,
+        "fpr": 0.0008493757570785335,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "sub18.domain1.com": {
+      "minutes": {
+        "tn": 26182,
+        "fp": 5,
+        "fn": 12648,
+        "tp": 3,
+        "n": 38838,
+        "f1": 0.0004739710877636464,
+        "fpr": 0.00019093443311566808,
+        "recall": 0.00023713540431586437,
+        "precision": 0.375,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 135563,
+        "fp": 51,
+        "fn": 17918,
+        "tp": 0,
+        "n": 153532,
+        "f1": 0.0,
+        "fpr": 0.00037606736767590367,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "sub19.domain1.com": {
+      "minutes": {
+        "tn": 12217,
+        "fp": 0,
+        "fn": 14514,
+        "tp": 0,
+        "n": 26731,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "precision": null,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 93546,
+        "fp": 9,
+        "fn": 26508,
+        "tp": 0,
+        "n": 120063,
+        "f1": 0.0,
+        "fpr": 9.62000962000962e-05,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "sub20.domain1.com": {
+      "minutes": {
+        "tn": 15050,
+        "fp": 24,
+        "fn": 4064,
+        "tp": 4,
+        "n": 19142,
+        "f1": 0.001953125,
+        "fpr": 0.00159214541594799,
+        "recall": 0.0009832841691248771,
+        "precision": 0.14285714285714285,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 96975,
+        "fp": 51,
+        "fn": 86269,
+        "tp": 0,
+        "n": 183295,
+        "f1": 0.0,
+        "fpr": 0.0005256323047430585,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "sub21.domain1.com": {
+      "minutes": {
+        "tn": 24447,
+        "fp": 2,
+        "fn": 7830,
+        "tp": 1,
+        "n": 32280,
+        "f1": 0.0002552974214960429,
+        "fpr": 8.180293672542844e-05,
+        "recall": 0.00012769761205465457,
+        "precision": 0.3333333333333333,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 135253,
+        "fp": 34,
+        "fn": 38652,
+        "tp": 0,
+        "n": 173939,
+        "f1": 0.0,
+        "fpr": 0.0002513175693156031,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "sub22.domain1.com": {
+      "minutes": {
+        "tn": 846,
+        "fp": 0,
+        "fn": 15462,
+        "tp": 3,
+        "n": 16311,
+        "f1": 0.0003878975950349108,
+        "fpr": 0.0,
+        "recall": 0.00019398642095053346,
+        "precision": 1.0,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 251247,
+        "fp": 10,
+        "fn": 399567,
+        "tp": 0,
+        "n": 650824,
+        "f1": 0.0,
+        "fpr": 3.9799886172325546e-05,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "sub3.domain1.com": {
+      "minutes": {
+        "tn": 3804,
+        "fp": 4,
+        "fn": 12474,
+        "tp": 5,
+        "n": 16287,
+        "f1": 0.0008007687379884689,
+        "fpr": 0.0010504201680672268,
+        "recall": 0.00040067313085984454,
+        "precision": 0.5555555555555556,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 203695,
+        "fp": 43,
+        "fn": 1278379,
+        "tp": 0,
+        "n": 1482117,
+        "f1": 0.0,
+        "fpr": 0.00021105537504049319,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "sub3.sub14.domain1.com": {
+      "minutes": {
+        "tn": 32386,
+        "fp": 6,
+        "fn": 3,
+        "tp": 0,
+        "n": 32395,
+        "f1": 0.0,
+        "fpr": 0.00018523092121511484,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 86238,
+        "fp": 461,
+        "fn": 4,
+        "tp": 0,
+        "n": 86703,
+        "f1": 0.0,
+        "fpr": 0.00531724702707067,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "sub4.domain1.com": {
+      "minutes": {
+        "tn": 14278,
+        "fp": 1,
+        "fn": 7325,
+        "tp": 0,
+        "n": 21604,
+        "f1": 0.0,
+        "fpr": 7.003291547027102e-05,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 98366,
+        "fp": 2,
+        "fn": 29628,
+        "tp": 2,
+        "n": 127998,
+        "f1": 0.0001349800904366606,
+        "fpr": 2.033181522446324e-05,
+        "recall": 6.749915626054674e-05,
+        "precision": 0.5,
+        "both_targets": false
+      }
+    },
+    "sub5.domain1.com": {
+      "minutes": {
+        "tn": 6873,
+        "fp": 14,
+        "fn": 17062,
+        "tp": 3,
+        "n": 23952,
+        "f1": 0.00035124692658939234,
+        "fpr": 0.0020328154493974154,
+        "recall": 0.00017579841781423968,
+        "precision": 0.17647058823529413,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 80741,
+        "fp": 49,
+        "fn": 25134,
+        "tp": 1,
+        "n": 105925,
+        "f1": 7.941234862021044e-05,
+        "fpr": 0.0006065107067706399,
+        "recall": 3.9785160135269546e-05,
+        "precision": 0.02,
+        "both_targets": false
+      }
+    },
+    "sub6.domain1.com": {
+      "minutes": {
+        "tn": 25619,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0,
+        "n": 25619,
+        "f1": null,
+        "fpr": 0.0,
+        "recall": null,
+        "precision": null,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 66217,
+        "fp": 1,
+        "fn": 0,
+        "tp": 0,
+        "n": 66218,
+        "f1": 0.0,
+        "fpr": 1.5101633996798454e-05,
+        "recall": null,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "sub8.domain1.com": {
+      "minutes": {
+        "tn": 12960,
+        "fp": 1,
+        "fn": 3706,
+        "tp": 0,
+        "n": 16667,
+        "f1": 0.0,
+        "fpr": 7.715454054471106e-05,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 143300,
+        "fp": 10,
+        "fn": 95156,
+        "tp": 7,
+        "n": 238473,
+        "f1": 0.00014708972473208659,
+        "fpr": 6.977880120019538e-05,
+        "recall": 7.355800048338115e-05,
+        "precision": 0.4117647058823529,
+        "both_targets": false
+      }
+    },
+    "sub9.domain1.com": {
+      "minutes": {
+        "tn": 13161,
+        "fp": 2,
+        "fn": 2269,
+        "tp": 1,
+        "n": 15433,
+        "f1": 0.0008798944126704796,
+        "fpr": 0.00015194104687381296,
+        "recall": 0.0004405286343612335,
+        "precision": 0.3333333333333333,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 274574,
+        "fp": 52,
+        "fn": 154368,
+        "tp": 1,
+        "n": 428995,
+        "f1": 1.295152245146417e-05,
+        "fpr": 0.0001893484229461158,
+        "recall": 6.477984569440755e-06,
+        "precision": 0.018867924528301886,
+        "both_targets": false
+      }
+    }
+  },
+  "excluded_non_http_rules": [
+    "bruteforce_login_server_attempt",
+    "bruteforce_login_success",
+    "change_ownership_1",
+    "change_ownership_2",
+    "change_permissions_1",
+    "change_permissions_2",
+    "list_file",
+    "make_directory_1",
+    "make_directory_2",
+    "make_files_1",
+    "make_files_2",
+    "password_change",
+    "read_file",
+    "restart_service",
+    "ssh_login_success"
+  ],
+  "limitations": [
+    "Direct HTTP adaptation of source log2timeline rules: moderate raw-line literal matches, strict explicit HTTP fields; unmatched = rule-negative, not verified benign.",
+    "No Y fit or threshold tuning; frozen X HGB is supervised comparator, not B2.",
+    "Observed minutes only; management/server combined separately from virtual hosts. Invalid rows counted and excluded. No exact deduplication across log rotations.",
+    "No raw identifiers or request targets exported."
+  ]
+}

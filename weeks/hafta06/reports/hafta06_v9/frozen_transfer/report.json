@@ -1,0 +1,61 @@
+{
+  "model": "Y cohort 1 HGB request shape + response size, frozen; not B2",
+  "train_events": 148442,
+  "train_minutes": 23445,
+  "calibration_minutes": 7815,
+  "threshold": 0.13277011411569486,
+  "calibration": {
+    "f1": 0.9999048434675041,
+    "fpr": 0.0003904724716907458,
+    "precision": 0.9998097050428164,
+    "recall": 1.0,
+    "tn": 2560,
+    "fp": 1,
+    "fn": 0,
+    "tp": 5254,
+    "average_precision": 0.9999703671743527
+  },
+  "reference_local_test": {
+    "tn": 2636,
+    "fp": 1,
+    "fn": 3,
+    "tp": 5176,
+    "n": 7816,
+    "f1": 0.9996137504828119,
+    "fpr": 0.0003792188092529389,
+    "recall": 0.9994207375941302,
+    "precision": 0.9998068379370292,
+    "both_targets": true,
+    "events": 77021,
+    "minutes": 7816
+  },
+  "replica_all_minutes": {
+    "tn": 17105,
+    "fp": 85,
+    "fn": 12868,
+    "tp": 8809,
+    "n": 38867,
+    "f1": 0.5762977985672696,
+    "fpr": 0.0049447353112274574,
+    "recall": 0.40637542095308393,
+    "precision": 0.9904429952777153,
+    "both_targets": false,
+    "events": 557452,
+    "minutes": 38867
+  },
+  "organization_x_development_only": {
+    "tn": 13357,
+    "fp": 376,
+    "fn": 2283,
+    "tp": 201,
+    "n": 16217,
+    "f1": 0.1313296308395949,
+    "fpr": 0.027379305322944733,
+    "recall": 0.08091787439613526,
+    "precision": 0.3483535528596187,
+    "both_targets": false,
+    "events": 177977,
+    "minutes": 16217
+  },
+  "limitations": "Target labels only for metric calculation; fixed source-trained model and threshold. Both organizations previously examined, X first 80% only, Y2 disjoint hosts but same organization and overlapping time. Weak rule labels; supervised comparator, no new independent third source."
+}

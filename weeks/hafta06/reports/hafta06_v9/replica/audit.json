@@ -1,0 +1,63 @@
+{
+  "events": 557452,
+  "normal_train_events": 130760,
+  "feature_names": [
+    "nov_0.01_max",
+    "nov_0.01_mean",
+    "nov_0.01_median",
+    "nov_0.01_tail",
+    "nov_0.03_max",
+    "nov_0.03_mean",
+    "nov_0.03_median",
+    "nov_0.03_tail",
+    "nov_0.1_max",
+    "nov_0.1_mean",
+    "nov_0.1_median",
+    "nov_0.1_tail",
+    "nov_0.25_max",
+    "nov_0.25_mean",
+    "nov_0.25_median",
+    "nov_0.25_tail",
+    "distance_max",
+    "distance_mean",
+    "distance_median",
+    "distance_tail",
+    "conditional_distance_max",
+    "conditional_distance_mean",
+    "conditional_distance_median",
+    "conditional_distance_tail",
+    "shape_unknown_max",
+    "shape_unknown_mean",
+    "shape_unknown_median",
+    "shape_unknown_tail",
+    "client_distance_mean",
+    "client_distance_max",
+    "client_conditional_distance_mean",
+    "client_conditional_distance_max"
+  ],
+  "scope": "same Y four-vhost development cohort, previously evaluated test; not independent final test",
+  "split": {
+    "train": [
+      0,
+      23320
+    ],
+    "calibration": [
+      23320,
+      31093
+    ],
+    "test": [
+      31093,
+      38867
+    ]
+  },
+  "seeds": [
+    42,
+    7,
+    19,
+    31,
+    61
+  ],
+  "threshold_policy": "validation F1 with FPR<=.035 and validation subblock FPR<=.05 when >=100 negatives; no test tuning",
+  "normal_reference": "normal train only; no rule predicate input; weak labels may correlate with response features",
+  "sequence_patterns": 2
+}

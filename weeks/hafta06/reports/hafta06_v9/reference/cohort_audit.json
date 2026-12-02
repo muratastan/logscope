@@ -1,0 +1,41 @@
+{
+  "archive_md5": "b1925ff7f043c391d501cfd404e0df10",
+  "selection": "four smallest complete virtual hosts by uncompressed bytes, not performance or labels",
+  "hosts": [
+    "lab-sub3.sub9.domain1.com",
+    "sub3.sub14.domain1.com",
+    "sub5.domain1.com",
+    "sub6.domain1.com"
+  ],
+  "counts": {
+    "raw_lines": 321502,
+    "events": 321502,
+    "positive_events": 25141
+  },
+  "label_counts_by_rule": {
+    "dir_scan": 8,
+    "file_inclusion": 138,
+    "bruteforce_login_web": 24995
+  },
+  "chronological_partitions": {
+    "train": {
+      "minutes": 23445,
+      "positive": 6635,
+      "start": "2025-03-15T15:29+00:00",
+      "end": "2025-04-20T03:50+00:00"
+    },
+    "calibration": {
+      "minutes": 7815,
+      "positive": 5254,
+      "start": "2025-04-20T03:51+00:00",
+      "end": "2025-04-25T14:05+00:00"
+    },
+    "test": {
+      "minutes": 7816,
+      "positive": 5179,
+      "start": "2025-04-25T14:06+00:00",
+      "end": "2025-05-01T00:21+00:00"
+    }
+  },
+  "limitations": "Weak rule labels; no authenticated sessions, clients pseudonymized by host+IP+UA. Raw local CSV contains URI; do not publish."
+}

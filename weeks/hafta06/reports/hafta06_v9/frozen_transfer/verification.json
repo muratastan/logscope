@@ -1,0 +1,17 @@
+{
+  "reference_local_test": {
+    "minutes": 7816,
+    "f1": 0.9996137504828119,
+    "fpr": 0.0003792188092529389
+  },
+  "replica_all_minutes": {
+    "minutes": 38867,
+    "f1": 0.5762977985672696,
+    "fpr": 0.0049447353112274574
+  },
+  "organization_x_development_only": {
+    "minutes": 16217,
+    "f1": 0.1313296308395949,
+    "fpr": 0.027379305322944733
+  }
+}

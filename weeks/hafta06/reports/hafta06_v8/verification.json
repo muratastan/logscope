@@ -1,0 +1,22 @@
+{
+  "transfer": {
+    "access_files": 163,
+    "events": 7422436,
+    "minute_groups": 451035,
+    "transfer_metrics_verified": true
+  },
+  "behavior": {
+    "predictions": 390800,
+    "model_seed_tests": 50,
+    "calibration_trials": 1045,
+    "both_targets": 15,
+    "recomputed": true
+  },
+  "response": {
+    "predictions": 234480,
+    "model_seed_tests": 30,
+    "calibration_trials": 1525,
+    "both_targets": 0,
+    "recomputed": true
+  }
+}

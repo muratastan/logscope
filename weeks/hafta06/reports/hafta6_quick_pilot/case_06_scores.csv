@@ -1,0 +1,4 @@
+minute_start_utc,requests,m1,m2,m3,m3_available,B0_score,B0_alert,B1_score,B1_alert,B1+D_score,B1+D_alert,B1+S_score,B1+S_alert,B2_score,B2_alert,volume_distribution_shift
+2026-12-02T20:50:00Z,680,1.0,1.0,1.0,True,6.08698,1,1.0,1,1.0,1,1.0,1,1.0,1,True
+2026-12-02T20:51:00Z,2092,1.0,1.0,1.0,True,10.02369,1,1.0,1,1.0,1,1.0,1,1.0,1,True
+2026-12-02T20:52:00Z,1440,1.0,1.0,1.0,True,8.71497,1,1.0,1,1.0,1,1.0,1,1.0,1,True

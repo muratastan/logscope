@@ -1,0 +1,14 @@
+LogScope — MEVCUT ASAMA DERIN KALITE SURUMU | 29.10.2026
+Ogrenciler: Murat Astan (230291021), Elif Feyza Unal (230291033)
+Yeni haftaya gecilmedi. Mevcut Django/FastAPI/React/SQLite, anonim JSONL,
+model sinyalleri, alarm incelmesi ve guvenlik gelistirildi.
+
+ILK OKUNACAK: docs/MEVCUT_ASAMA_DERIN_KALITE_GELISTIRMESI.md
+WINDOWS KALITE: MEVCUT_ASAMA_DERIN_TEST_WINDOWS.bat
+KANIT: reports/validation/offline_full_api_smoke.json
+DURUM: 68 Python testi, 8 JS/JSX parse, 19 rota, 146435 OFFLINE
+simulasyon olayi gercek FastAPI/SQLite uzerinden kabul edildi; 520 arastirma
+uyarisi kaydedildi. Bu gercek Django/Locust trafigi veya nihai F1 degildir.
+
+ACIK: Canli Locust 120k HTTP/1200 dk/8 senaryo/5 seed;
+PostgreSQL canli; React npm derleme; 20 kullanici p95; harici veri setleri.

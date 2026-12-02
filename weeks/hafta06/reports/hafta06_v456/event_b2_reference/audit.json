@@ -1,0 +1,57 @@
+{
+  "source": "EXTERNAL_SOURCE_USER_SUPPLIED_NOT_INDEPENDENTLY_AUTHENTICATED",
+  "input_sha256": {
+    "events": "11b3a8aaf25c016f8129f3eaa01e3ae2651a0c553a2add7268694ac3e80d27ad",
+    "labels": "f33714847da846de6559f46b1abc9cae939af348947e9a6911e1db55f459443e"
+  },
+  "events": 213205,
+  "observed_minutes": 20272,
+  "cross_split_sessions": 5,
+  "excluded_crossing_windows": 67,
+  "traffic_seeds": [],
+  "minute_label_rule": "any externally labeled anomalous event",
+  "features": {
+    "shape": [
+      "bytes",
+      "path_len",
+      "depth",
+      "query_len",
+      "has_query"
+    ],
+    "structure": [
+      "path_entropy",
+      "query_entropy",
+      "digit_ratio",
+      "alpha_ratio",
+      "other_ratio",
+      "distinct_ratio",
+      "seg_max",
+      "seg_mean"
+    ],
+    "rarity": [
+      "route_freq",
+      "size_depth_freq",
+      "size_path_freq",
+      "path_query_freq",
+      "structure_freq"
+    ],
+    "client": [
+      "client_count",
+      "client_unique",
+      "client_rarity_min",
+      "client_size_min",
+      "client_size_max",
+      "client_path_max"
+    ]
+  },
+  "prefixspan_patterns": 120,
+  "test_status": "retrospective previously exposed test",
+  "fit": "Normal TRAIN events only; M1 density subsample 4000 fixed; M2 isolation forest; M3 V3 sequence; all thresholds and configurations selected on validation. B2+Z separately adds Robust Z volume.",
+  "seeds": [
+    42,
+    11,
+    23,
+    71,
+    97
+  ]
+}
