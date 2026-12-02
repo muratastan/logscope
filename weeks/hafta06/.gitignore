@@ -1,0 +1,64 @@
+# secrets / local environment
+.env
+.env.*
+!.env.example
+.venv/
+node_modules/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+frontend/dist/
+*.sqlite
+*.sqlite3
+*.db
+# generated logs are synthetic but may grow large
+*.jsonl
+!ornek_veri/*.jsonl
+# local generated artifacts
+*.log
+.vscode/*.log
+.DS_Store
+Thumbs.db
+
+# Private external archives and derived data: never publish by default.
+datasets/harici/*.zip
+reports/hafta06_hedef_odakli/**/hazir_veri/
+reports/hafta06_hedef_odakli/**/test_predictions.csv
+reports/hafta06_hedef_odakli/tekrar_*/
+
+# V4-V6 private datasets and local derived records
+/datasets/harici/*.tar.gz
+/datasets/harici/*.part
+/datasets/harici/organization-y-inventory.json
+/reports/hafta06_v456/reproduction/
+/reports/hafta06_v456/reference/predictions.csv
+/reports/hafta06_biblio/
+
+# V7 private external inputs, scores, model artifacts
+/datasets/harici/*-canonical.csv
+/datasets/harici/*-schema.json
+/reports/hafta06_v7/**/predictions.csv
+/reports/hafta06_v7/reproduction/
+/reports/hafta06_v7/y_replication/
+/reports/hafta06_v7/*.json
+/reports/hafta06_v7/**/*.joblib
+/reviewed_labels.csv
+
+# V8 raw URI data and locally generated evaluations
+/datasets/harici/organization-y-cohort-local.csv
+/datasets/harici/organization-y-cohort-local.audit.json
+/reports/hafta06_v8/reproduction/
+/reports/hafta06_v8/**/predictions.csv
+/reports/hafta06_v8/**/*_predictions.csv
+
+# V9 local artifacts and predictions derived from real log archives
+/reports/hafta06_v9/reproduction/
+/reports/hafta06_v9/**/*predictions.csv
+/datasets/harici/*cohort*.csv
+/datasets/harici/*cohort*.audit.json
+
+# Local Week 3/4 capture and test evidence (publish only reviewed summaries)
+/reports/hafta3_4_kapanis/full_capture/
+/reports/hafta3_4_kapanis/pilot/

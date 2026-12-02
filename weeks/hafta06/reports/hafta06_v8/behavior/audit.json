@@ -1,0 +1,42 @@
+{
+  "events": 321502,
+  "minutes": 39076,
+  "positive_minutes": 17068,
+  "split": {
+    "train": [
+      0,
+      23445
+    ],
+    "calibration": [
+      23445,
+      31260
+    ],
+    "test": [
+      31260,
+      39076
+    ]
+  },
+  "train_normal_minutes": 16810,
+  "sequence_patterns": 4,
+  "train_sequences": 55643,
+  "sequence_coverage": {
+    "train": 0.9623373853700149,
+    "calibration": 0.999872040946897,
+    "test": 0.9998720573183214
+  },
+  "client_minute_groups": 211716,
+  "minute_features": 156,
+  "client_features": 50,
+  "seeds": [
+    42,
+    7,
+    19,
+    31,
+    61
+  ],
+  "provenance": "Organization Y verified source, 4 smallest complete vhosts by bytes; weak rule labels",
+  "scope": "exploratory local 60/20/20 replication; Y was previously assessed by frozen transfer; not untouched external holdout",
+  "feature_policy": "no rule predicates/raw method/status/UA/identifier; client ID used for grouping only, route hash for frequency only. Weak rule correlations may remain.",
+  "threshold_policy": "F1 maximized under FPR<=.05 on calibration only; strict > threshold on test. No test tuning.",
+  "limitations": "Four-vhost cohort, not all Y; inferred client histories; no authenticated sessions, exact deduplication or independently verified labels."
+}

@@ -1,0 +1,101 @@
+{
+  "archive_sha256": "1429caba2803c3e8c90e9fb287bc04f6f8249f8bb34712b39127044e134d631f",
+  "raw_counts": {
+    "raw_lines": 213205
+  },
+  "observed_minutes": 20272,
+  "development_minutes": 16217,
+  "development_events": 177977,
+  "original_test_start_utc": "2025-10-04T08:25:00+00:00",
+  "original_test_labels_evaluated": false,
+  "weak_labels": "same Apache adaptation as previous X experiment; rule-derived, not independent",
+  "source_access_logs": 15,
+  "minute_class_counts": [
+    13733,
+    2484
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "ranges": {
+        "train": [
+          "2025-09-23T00:35:00+00:00",
+          "2025-09-28T16:25:00+00:00"
+        ],
+        "calibration": [
+          "2025-09-28T16:26:00+00:00",
+          "2025-09-30T02:25:00+00:00"
+        ],
+        "diagnostic": [
+          "2025-09-30T02:26:00+00:00",
+          "2025-10-01T12:21:00+00:00"
+        ]
+      },
+      "positive_minutes": {
+        "train": 1189,
+        "calibration": 349,
+        "diagnostic": 451
+      },
+      "patterns": 120,
+      "sequence_coverage": 0.9995066600888012
+    },
+    {
+      "fold": 2,
+      "ranges": {
+        "train": [
+          "2025-09-23T00:35:00+00:00",
+          "2025-10-01T12:21:00+00:00"
+        ],
+        "calibration": [
+          "2025-10-01T12:22:00+00:00",
+          "2025-10-02T22:31:00+00:00"
+        ],
+        "diagnostic": [
+          "2025-10-02T22:32:00+00:00",
+          "2025-10-04T08:24:00+00:00"
+        ]
+      },
+      "positive_minutes": {
+        "train": 1989,
+        "calibration": 259,
+        "diagnostic": 236
+      },
+      "patterns": 120,
+      "sequence_coverage": 0.9990133201776024
+    }
+  ],
+  "feature_names": [
+    "bytes",
+    "path_len",
+    "depth",
+    "query_len",
+    "has_query",
+    "seg_max",
+    "seg_mean",
+    "path_entropy",
+    "query_entropy",
+    "digit_ratio",
+    "alpha_ratio",
+    "other_ratio",
+    "distinct_ratio",
+    "param_count",
+    "size_missing",
+    "target_len",
+    "unique_segments",
+    "punct_path",
+    "path_transitions",
+    "query_transitions",
+    "decoding_length_delta",
+    "uppercase_ratio",
+    "max_shape_run",
+    "trailing_slash"
+  ],
+  "seed": 42,
+  "limitations": [
+    "Both diagnostics are within previously used X development data; not new independent holdouts.",
+    "Calibration selects candidate and threshold separately in each fold. No original test metrics.",
+    "Normal branch uses weak normal-minute labels, inferred client histories split-isolated; shared client identities across periods are not features.",
+    "L models are weak-label supervised comparators; masked path model may learn source-rule correlations; not original B2.",
+    "No exact source rule strings, method, status, raw user-agent or identifier features."
+  ]
+}

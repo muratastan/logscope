@@ -1,0 +1,70 @@
+{
+  "scope": "Real loopback HTTP FastAPI/Uvicorn + temporary SQLite, 20 virtual clients in one QA workspace with shared authenticated session; offline simulation fixture; read endpoints only, prewarmed; not PostgreSQL/React/Locust or production",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "fixture_events": 146435,
+  "upload_ms": 3340.556457000048,
+  "concurrency": 20,
+  "seconds": 6.816674025000111,
+  "mode": "short fixed-round pilot",
+  "requests": 1200,
+  "errors": 0,
+  "p95_ms": 222.63003354992173,
+  "per_endpoint": {
+    "/api/dashboard": {
+      "requests": 240,
+      "errors": 0,
+      "p50_ms": 150.27617099997315,
+      "p95_ms": 272.4774327000887,
+      "max_ms": 358.3466990000943
+    },
+    "/api/alarms": {
+      "requests": 240,
+      "errors": 0,
+      "p50_ms": 105.83863399983784,
+      "p95_ms": 192.14399775000848,
+      "max_ms": 251.42758300012247
+    },
+    "/api/traffic/windows": {
+      "requests": 240,
+      "errors": 0,
+      "p50_ms": 125.64583800008222,
+      "p95_ms": 233.70519795006425,
+      "max_ms": 273.3287389999077
+    },
+    "/api/data-quality": {
+      "requests": 240,
+      "errors": 0,
+      "p50_ms": 100.10367099994255,
+      "p95_ms": 193.34554259997955,
+      "max_ms": 255.14418799980376
+    },
+    "/api/health": {
+      "requests": 240,
+      "errors": 0,
+      "p50_ms": 36.75423249990217,
+      "p95_ms": 93.57095485000855,
+      "max_ms": 187.77077899994765
+    }
+  },
+  "cold_first_request_ms": {
+    "/api/dashboard": 157.145010000022,
+    "/api/alarms": 3.2655159998284944,
+    "/api/traffic/windows": 868.9881760001299,
+    "/api/data-quality": 502.79859300007956,
+    "/api/health": 1.5507079999679263
+  },
+  "api_read_target_pass": true,
+  "full_10min_1000_target_evaluated": false,
+  "api_observation_ms": [
+    102.90135400009603,
+    81.14760400007981,
+    85.79440699986662,
+    86.08583099999123,
+    130.52790900019318
+  ],
+  "api_observation_p95_ms": 125.00259800017375,
+  "browser_render_latency_verified": false,
+  "postgres_verified": false,
+  "locust_verified": false
+}

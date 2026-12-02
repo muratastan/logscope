@@ -1,0 +1,42 @@
+{
+  "archive_md5": "b1925ff7f043c391d501cfd404e0df10",
+  "selection": "complete vhosts by ascending uncompressed bytes, ranks 5 through 8, not labels or performance",
+  "hosts": [
+    "sub16.domain1.com",
+    "sub18.domain1.com",
+    "sub19.domain1.com",
+    "sub4.domain1.com"
+  ],
+  "counts": {
+    "raw_lines": 557453,
+    "events": 557452,
+    "positive_events": 93559,
+    "parse_failed": 1
+  },
+  "label_counts_by_rule": {
+    "bruteforce_login_web": 92668,
+    "file_inclusion": 879,
+    "dir_scan": 12
+  },
+  "chronological_partitions": {
+    "train": {
+      "minutes": 23320,
+      "positive": 7767,
+      "start": "2025-04-04T00:31+00:00",
+      "end": "2025-04-20T05:14+00:00"
+    },
+    "calibration": {
+      "minutes": 7773,
+      "positive": 7363,
+      "start": "2025-04-20T05:15+00:00",
+      "end": "2025-04-25T14:47+00:00"
+    },
+    "test": {
+      "minutes": 7774,
+      "positive": 6547,
+      "start": "2025-04-25T14:48+00:00",
+      "end": "2025-05-01T00:21+00:00"
+    }
+  },
+  "limitations": "Weak rule labels; no authenticated sessions, clients pseudonymized by host+IP+UA. Raw local CSV contains URI; do not publish."
+}

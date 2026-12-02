@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "new_unit_tests": 5,
+  "full_suite_tests": 79,
+  "synthetic_canonical_end_to_end": "passed, 300 minutes, 11 model conditions; not a real external dataset result",
+  "biblio_documented_format_fixture": "passed",
+  "Y_common_combined_conversion_fixture": "passed",
+  "actual_organization_y": "missing, network/DNS blocked",
+  "actual_biblio": "missing, network/DNS blocked",
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}

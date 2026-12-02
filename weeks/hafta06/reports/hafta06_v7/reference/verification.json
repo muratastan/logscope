@@ -1,0 +1,10 @@
+{
+  "prediction_rows": 44594,
+  "model_fold_tests": 22,
+  "calibration_candidates": 150,
+  "fpr_constraint_checked": true,
+  "all_metrics_recomputed": true,
+  "original_test_exclusion_checked": true,
+  "both_targets_count": 0,
+  "scope": "Arithmetic and chronology; no independent verification of source labels or new external data."
+}

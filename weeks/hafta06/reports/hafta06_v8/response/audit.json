@@ -1,0 +1,98 @@
+{
+  "events": 321502,
+  "minutes": 39076,
+  "train_normal_events": 120995,
+  "train_normal_minutes": 16810,
+  "normal_response_size_categories": 490,
+  "sequence_patterns": 2,
+  "normal_train_sequences": 55643,
+  "sequence_coverage": {
+    "train": 0.9623373853700149,
+    "calibration": 0.999872040946897,
+    "test": 0.9998720573183214
+  },
+  "split": {
+    "train": [
+      0,
+      23445
+    ],
+    "calibration": [
+      23445,
+      31260
+    ],
+    "test": [
+      31260,
+      39076
+    ]
+  },
+  "feature_groups": {
+    "rarity": [
+      "unseen",
+      "rare",
+      "unseen_frac",
+      "rare_frac",
+      "client_unseen",
+      "client_unseen_frac",
+      "client_unseen3",
+      "client_active3",
+      "client_unseen5",
+      "client_active5",
+      "client_unseen15",
+      "client_active15",
+      "client_unseen60",
+      "client_active60"
+    ],
+    "profile": [
+      "unseen",
+      "rare",
+      "unseen_frac",
+      "rare_frac",
+      "client_unseen",
+      "client_unseen_frac",
+      "client_unseen3",
+      "client_active3",
+      "client_unseen5",
+      "client_active5",
+      "client_unseen15",
+      "client_active15",
+      "client_unseen60",
+      "client_active60",
+      "n",
+      "clients",
+      "profile_frac",
+      "profile_unseen",
+      "client_profile_unseen",
+      "rsize",
+      "profile_rarity",
+      "client_maxr",
+      "client_profile_rarity",
+      "size_var",
+      "client_bytes_mean",
+      "client_bytes_std",
+      "client_bytes_max"
+    ],
+    "compact": [
+      "unseen",
+      "unseen_frac",
+      "client_unseen",
+      "client_active3",
+      "client_active5",
+      "client_active15",
+      "client_unseen5",
+      "client_unseen15"
+    ]
+  },
+  "calibration_unseen_response_rate_positive_events": 0.9975189035916824,
+  "calibration_seen_response_rate_negative_events": 0.9836825578075935,
+  "seeds": [
+    42,
+    7,
+    19,
+    31,
+    61
+  ],
+  "scope": "4 complete size-selected vhosts; exploratory local Y chronological split; same development dataset previously evaluated",
+  "normal_fit": "normal training minute events only, exact response size frequency, leave-one-out for own normal training event; no rule-match signals",
+  "threshold_policy": "selection on validation only; FPR<=.04 safety margin, test target FPR<=.05",
+  "limitations": "Weak rule labels, indirect correlations with response sizes; no independent adjudication, no exact duplicate removal; not full Y or external transfer. B2+N is additional model, B2_response contains original KMeans/DBSCAN/IF/PrefixSpan."
+}

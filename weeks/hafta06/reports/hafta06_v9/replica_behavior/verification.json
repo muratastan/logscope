@@ -1,0 +1,7 @@
+{
+  "predictions": 388700,
+  "model_seed_tests": 50,
+  "calibration_trials": 1045,
+  "both_targets": 15,
+  "recomputed": true
+}
