@@ -1,0 +1,196 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "01 · Python bağımlılıkları",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "problemMatcher": [],
+      "args": [
+        "-m",
+        "pip",
+        "install",
+        "-r",
+        "requirements-dev.txt"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "02 · PostgreSQL (Docker)",
+      "type": "shell",
+      "command": "docker compose up -d postgres",
+      "problemMatcher": []
+    },
+    {
+      "label": "03 · Django test sitesi :8001",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "isBackground": true,
+      "problemMatcher": [],
+      "args": [
+        "scripts/run_django.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "04 · FastAPI :8000",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "isBackground": true,
+      "problemMatcher": [],
+      "args": [
+        "scripts/run_api.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "05 · React :5173",
+      "type": "shell",
+      "command": "npm run dev --prefix frontend",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "06 · Locust :8089 (yerel)",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "isBackground": true,
+      "problemMatcher": [],
+      "args": [
+        "scripts/run_locust.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "07 · Testler",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "problemMatcher": [],
+      "args": [
+        "-m",
+        "pytest",
+        "-q",
+        "tests"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "08 · VS Code klasör kontrolü",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "problemMatcher": [],
+      "args": [
+        "scripts/check_structure.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "09 - Hafta 06 deney bagimliliklari",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "-m",
+        "pip",
+        "install",
+        "-r",
+        "requirements-experiments.txt"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "10 - Simulasyon deneyini tekrar calistir",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "scripts/run_target_experiments.py",
+        "simulasyon"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "11 - Organization X gercek veri deneyini tekrar calistir",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "scripts/run_target_experiments.py",
+        "gercek"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "12 - Her iki deneyi tekrar calistir",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "scripts/run_target_experiments.py",
+        "ikisi"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "14 - V4 V5 V6 dependencies",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "-m",
+        "pip",
+        "install",
+        "-r",
+        "requirements-v456.txt"
+      ],
+      "problemMatcher": [],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "15 - V4 V5 V6 all model experiments",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "scripts/run_f1_v456.py"
+      ],
+      "problemMatcher": [],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "16 - External dataset inventory",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "scripts/dataset_manager.py",
+        "check"
+      ],
+      "problemMatcher": [],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    }
+  ]
+}
