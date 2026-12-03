@@ -1,0 +1,4 @@
+LogScope V9 - Hafta 06 kapanis guncellemesi
+Ilk dosya: HAFTA_06_KAPANIS_BASLA.md
+Hafta 3/4 canli testler BLOCKED; 88 Python testi gecti.
+Hafta 7-9 kapsam disi. Y arsivi kullanicida; Biblio istege bagli ve kapsam disi.
