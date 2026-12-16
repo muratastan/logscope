@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "storage": "postgresql",
+  "tool": "Locust",
+  "fixture_events": 146435,
+  "fixture_type": "performance fixture; not model validation",
+  "configured_users": 20,
+  "observed_20_users_span_seconds": 655.0,
+  "wall_elapsed_seconds": 660.9530000000013,
+  "request_count": 22911,
+  "failure_count": 0,
+  "p95_ms": 130.0,
+  "returncode": 0,
+  "note": "Local development instance; retained original CSV evidence."
+}

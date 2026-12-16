@@ -1,0 +1,23 @@
+{
+  "events": 1326828,
+  "unique_minute_windows": 1346,
+  "ambiguous_windows": 37,
+  "split_by_seed": {
+    "11": "train",
+    "23": "train",
+    "42": "train",
+    "71": "validation",
+    "97": "test"
+  },
+  "chronological_seed_order": [
+    11,
+    23,
+    42,
+    71,
+    97
+  ],
+  "jsonl": "[LOCAL_PATH]",
+  "manifest": "[LOCAL_PATH]",
+  "declared_source": "D:\\LogScope_Capture\\full_capture\\locust_runs_manifest.csv",
+  "note": "Locally declared Locust run files; independently recheck via verify_week3_acceptance. Labels are excluded from JSONL."
+}

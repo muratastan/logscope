@@ -1,0 +1,193 @@
+{
+  "dataset_origin": "offline_statistical_simulation",
+  "file_names": {
+    "jsonl": "logscope_offline_seed42_1200m.jsonl",
+    "manifest": "scenario_manifest_seed42.csv"
+  },
+  "data": {
+    "events": 142726,
+    "rejected_events": 0,
+    "minutes": 1200,
+    "cross_split_sessions": 0,
+    "split_minutes": {
+      "train": 720,
+      "validation": 240,
+      "test": 240
+    },
+    "scenarios": {
+      "normal_steady": 150,
+      "anomaly_latency": 150,
+      "normal_campaign": 150,
+      "anomaly_rare_route": 150,
+      "anomaly_5xx": 150,
+      "normal_hourly_rise": 150,
+      "anomaly_login_fail": 150,
+      "normal_route_mix": 150
+    },
+    "normal_train_windows": 360,
+    "normal_validation_windows": 120,
+    "m3_coverage_test": 1.0
+  },
+  "feature_names": [
+    "log_request_count",
+    "rate_4xx",
+    "rate_5xx",
+    "log_p50_ms",
+    "log_p95_ms",
+    "unique_sessions_per_event",
+    "route_diversity",
+    "avg_request_interval_s",
+    "rare_route_ratio",
+    "failed_login_rate"
+  ],
+  "figures": [
+    "06_ablation_f1.png",
+    "07_B2_karisiklik_matrisi.png",
+    "08_test_precision_recall.png"
+  ],
+  "models": {
+    "M1": "RobustScaler + train-only KMeans/DBSCAN core distance",
+    "M2": "IsolationForest fitted to NORMAL train windows only",
+    "M3": "PrefixSpan frequent sessions from NORMAL train windows only",
+    "M4": "B0/B1/B1+D/B1+S/B2; validation-normal 95% thresholds",
+    "kmeans_selected_k": 5,
+    "dbscan_eps": 0.93678,
+    "dbscan_noise_fraction_train": 0.0972,
+    "dbscan_no_core_fallback": false,
+    "train_session_sequences": 3296,
+    "frequent_patterns_found": 35
+  },
+  "results_test_only": {
+    "B0": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "normal_fpr": 0.0667,
+      "average_precision": 0.384,
+      "tn": 112,
+      "fp": 8,
+      "fn": 120,
+      "tp": 0,
+      "alerts": 8,
+      "threshold": 2.442288,
+      "bootstrap_exploratory": {
+        "f1_95ci": [
+          0.0,
+          0.0
+        ],
+        "normal_fpr_95ci": [
+          0.024,
+          0.1181
+        ]
+      }
+    },
+    "B1": {
+      "precision": 0.85,
+      "recall": 0.2833,
+      "f1": 0.425,
+      "normal_fpr": 0.05,
+      "average_precision": 0.7513,
+      "tn": 114,
+      "fp": 6,
+      "fn": 86,
+      "tp": 34,
+      "alerts": 40,
+      "threshold": 0.977778,
+      "bootstrap_exploratory": {
+        "f1_95ci": [
+          0.3206,
+          0.5283
+        ],
+        "normal_fpr_95ci": [
+          0.0083,
+          0.0742
+        ]
+      }
+    },
+    "B1+D": {
+      "precision": 0.9545,
+      "recall": 0.35,
+      "f1": 0.5122,
+      "normal_fpr": 0.0167,
+      "average_precision": 0.8279,
+      "tn": 118,
+      "fp": 2,
+      "fn": 78,
+      "tp": 42,
+      "alerts": 44,
+      "threshold": 0.969917,
+      "bootstrap_exploratory": {
+        "f1_95ci": [
+          0.4105,
+          0.6123
+        ],
+        "normal_fpr_95ci": [
+          0.0,
+          0.0264
+        ]
+      }
+    },
+    "B1+S": {
+      "precision": 0.8537,
+      "recall": 0.2917,
+      "f1": 0.4348,
+      "normal_fpr": 0.05,
+      "average_precision": 0.785,
+      "tn": 114,
+      "fp": 6,
+      "fn": 85,
+      "tp": 35,
+      "alerts": 41,
+      "threshold": 0.705674,
+      "bootstrap_exploratory": {
+        "f1_95ci": [
+          0.3347,
+          0.5325
+        ],
+        "normal_fpr_95ci": [
+          0.0083,
+          0.0742
+        ]
+      }
+    },
+    "B2": {
+      "precision": 0.9545,
+      "recall": 0.35,
+      "f1": 0.5122,
+      "normal_fpr": 0.0167,
+      "average_precision": 0.8517,
+      "tn": 118,
+      "fp": 2,
+      "fn": 78,
+      "tp": 42,
+      "alerts": 44,
+      "threshold": 0.777569,
+      "bootstrap_exploratory": {
+        "f1_95ci": [
+          0.4105,
+          0.6123
+        ],
+        "normal_fpr_95ci": [
+          0.0,
+          0.0264
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "B2_minus_B1_F1": 0.0872,
+    "B2_better_than_B1_F1": true,
+    "B2_meets_target_F1_080": false,
+    "B2_meets_target_normal_FPR_005": true
+  },
+  "protocol": "Splits from external minute manifest; train normal only; fit+scaler+route priors+PrefixSpan never see validation or test; thresholds only normal validation; fixed held-out test evaluation. Missing M3 is excluded and weights rescaled.",
+  "limitations": [
+    "Synthetic scenarios are not evidence of attack detection on real users.",
+    "False positive rate / F1 targets are evaluated, not guaranteed.",
+    "Moving-block CIs measure exploratory within-test uncertainty, not uncertainty across independent datasets.",
+    "Single offline seed is NOT the required five Locust seeds; real HTTP matrix still needs execution.",
+    "Session identifiers are used only to form within-minute route sequences, never as numeric model features.",
+    "The 10 feature set does not explicitly encode hour-of-day; scheduling artefacts need independent testing."
+  ],
+  "elapsed_seconds": 5.32
+}

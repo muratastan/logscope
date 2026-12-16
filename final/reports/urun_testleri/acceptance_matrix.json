@@ -1,0 +1,86 @@
+{
+  "ready_for_final_release": false,
+  "checks": {
+    "F1": {
+      "status": "PASS",
+      "detail": "JSONL contract, bad/duplicate counts, resume and concurrent replay",
+      "evidence": "runtime/qa.json"
+    },
+    "F2": {
+      "status": "PARTIAL",
+      "detail": "Selected privacy probes; source route sanitization and OWASP manual review required",
+      "evidence": "reports/hafta07_10/week9_privacy.json"
+    },
+    "F3": {
+      "status": "PASS",
+      "detail": "Real traffic windows + date/route filtering + paced browser visibility",
+      "evidence": "reports\\urun_testleri\\replay\\20261204T072142Z_57579d.json"
+    },
+    "F4": {
+      "status": "PARTIAL",
+      "detail": "K-Means/DBSCAN summaries available; independent hour/route contextual profile and validation evidence still review",
+      "evidence": "reports/hafta07_10/v11/acceptance.json"
+    },
+    "F5": {
+      "status": "PASS",
+      "detail": "Independent controlled HTTP B2, F1 and FPR thresholds; all five conditions in experiment report",
+      "evidence": "reports/hafta07_10/v11/acceptance.json"
+    },
+    "F6": {
+      "status": "PARTIAL",
+      "detail": "PrefixSpan and rare transition signals; verify frequent sub-sequence display, missing-data indication and contextual evidence in browser",
+      "evidence": "manual check + model report"
+    },
+    "F7": {
+      "status": "PARTIAL",
+      "detail": "Frozen-model alarms, evidence, review state; verify link to sanitized example record and UI traceability",
+      "evidence": "reports/hafta07_10/week7_mvp.json"
+    },
+    "F8": {
+      "status": "PARTIAL",
+      "detail": "Authentication, CSV and print-to-PDF; manually test role-specific access, date and route filters, actual PDF output",
+      "evidence": "manual UAT + privacy report"
+    },
+    "NF1": {
+      "status": "PASS",
+      "detail": "20 users >=600 sec, >=1000 responses, p95 <800 ms; 20-minute window-to-DOM p95 <=15s",
+      "evidence": "reports\\urun_testleri\\performance\\20261207T204438Z_3f05ea\\suite.json; reports\\urun_testleri\\replay\\20261204T072142Z_57579d.json"
+    },
+    "NF2": {
+      "status": "PASS",
+      "detail": "PostgreSQL resume/idempotency and isolated restore drill",
+      "evidence": "reports\\urun_testleri\\backup\\20261204T074403Z_c646d4.json; runtime/qa.json"
+    },
+    "NF3": {
+      "status": "PARTIAL",
+      "detail": "Selected security checks plus manual OWASP/privacy review, secret rotation, dependency scan",
+      "evidence": "reports/hafta07_10/week9_privacy.json"
+    },
+    "NF4": {
+      "status": "PARTIAL",
+      "detail": "Coverage >=70%, seed/threshold/model version, repeatable container deployment; verify live deployment and build",
+      "evidence": "coverage/summary.json"
+    },
+    "full_controlled_data": {
+      "status": "PASS",
+      "detail": "120k+ real controlled requests; >=1200 full windows; 8 scenarios, 5 seeds",
+      "evidence": "reports/hafta07_10/v11/acceptance.json"
+    },
+    "background_worker": {
+      "status": "PASS",
+      "detail": "PostgreSQL worker processes new batch, no manual scoring",
+      "evidence": "reports/hafta07_10/week8_worker.json"
+    },
+    "stress_spike_soak": {
+      "status": "MEASURED",
+      "detail": "Capacity / resilience results; review actual error and recovery behavior",
+      "evidence": "performance/*/suite.json"
+    },
+    "release": {
+      "status": "OPEN",
+      "detail": "External secured live link, manual UAT, full OWASP review, demo video, signed-off user guide and GitHub v1.0",
+      "evidence": "manual final checklist"
+    }
+  },
+  "note": "Partial code or earlier pilot does not imply final acceptance. Manual sign-off remains necessary."
+}

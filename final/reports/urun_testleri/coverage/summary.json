@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "status": "MEASURED",
+  "modules": [
+    "backend.event_contract",
+    "backend.analysis",
+    "backend.research_training",
+    "backend.fullstack",
+    "backend.resumable",
+    "backend.v11_registry",
+    "scripts.analysis_worker"
+  ],
+  "module_presence": {
+    "backend.event_contract": true,
+    "backend.analysis": true,
+    "backend.research_training": true,
+    "backend.fullstack": true,
+    "backend.resumable": true,
+    "backend.v11_registry": true,
+    "scripts.analysis_worker": true
+  },
+  "core_line_coverage_pct": 89.60138648180242,
+  "combined_line_branch_coverage_pct": 86.54447921323201,
+  "pytest_exit_code": 0,
+  "tests": 145,
+  "skipped": 0,
+  "measured_at": "2026-12-09T00:34:37.275932+00:00"
+}

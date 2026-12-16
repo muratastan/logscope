@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "scope": "PostgreSQL API, synthetic surprise probe; not model accuracy",
+  "model_variant": "v11_live",
+  "model_origin": "v11_controlled_live_http",
+  "events": 120,
+  "minutes": 4,
+  "alarms": 4,
+  "persisted_and_explained": true,
+  "idempotent": true,
+  "csv_export": true,
+  "note": "No actual attacks asserted; existing workspace not modified."
+}

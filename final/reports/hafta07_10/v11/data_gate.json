@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "checks": {
+    "at_least_120000_http_events": true,
+    "at_least_1200_unambiguous_windows": true,
+    "all_8_scenarios": true,
+    "at_least_5_seeds": true,
+    "all_splits_present": true,
+    "normal_and_anomaly_in_each_split": true,
+    "split_is_chronological": true,
+    "unique_minute_utc_keys": true,
+    "paired_jsonl_exists": true,
+    "paired_jsonl_allowlist_valid": true,
+    "paired_jsonl_counts_match": true
+  },
+  "event_count_manifest": 1326828,
+  "events_verified_in_jsonl": 1326828,
+  "jsonl_invalid_or_duplicate": 0,
+  "usable_windows": 1304,
+  "excluded_or_ambiguous_windows": 42,
+  "scenarios": [
+    "anomaly_5xx",
+    "anomaly_latency",
+    "anomaly_login_fail",
+    "anomaly_rare_route",
+    "normal_campaign",
+    "normal_hourly_rise",
+    "normal_route_mix",
+    "normal_steady"
+  ],
+  "seeds": [
+    11,
+    23,
+    42,
+    71,
+    97
+  ],
+  "split_counts": {
+    "train": 787,
+    "validation": 255,
+    "test": 262
+  },
+  "provenance_limit": "This gate cannot independently prove real HTTP/Locust execution. Keep original run manifests and Locust CSV logs.",
+  "excluded_boundary_or_mixed_minutes": 42,
+  "original_capture_integrity": {
+    "passed": true,
+    "checks": {
+      "all_8_scenarios_with_5_seeds": true,
+      "all_capture_files_valid": true,
+      "all_capture_files_sha256_present_and_matching": true,
+      "at_least_120000_declared_http_rows": true
+    },
+    "run_count": 40,
+    "valid_run_count": 40,
+    "total_verified_capture_rows": 1326828,
+    "seed_count": 5,
+    "issues": [],
+    "provenance_limit": "Integrity verification only; original Locust CSV reports, local server logs and collection metadata must be retained to substantiate live HTTP execution."
+  },
+  "seed_split_integrity": true,
+  "split_seed_counts": {
+    "train": 3,
+    "validation": 1,
+    "test": 1
+  }
+}
