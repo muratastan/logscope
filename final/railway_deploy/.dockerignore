@@ -1,0 +1,7 @@
+**/.env
+**/.env.*
+**/*.sqlite*
+**/*.jsonl
+**/*.pem
+**/*.key
+**/__pycache__/

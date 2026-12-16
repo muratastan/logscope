@@ -1,0 +1,75 @@
+# Local classroom deployment; keep the same project name/pg_data volume.
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: logscope
+      POSTGRES_USER: logscope_dev
+      POSTGRES_PASSWORD: ${LOGSCOPE_DB_PASSWORD:?Set private password in .env}
+    ports: ["127.0.0.1:5432:5432"]
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ./db/01_research_core.sql:/docker-entrypoint-initdb.d/01_research_core.sql:ro
+      - ./db/02_product_extensions.sql:/docker-entrypoint-initdb.d/02_product_extensions.sql:ro
+      - ./db/03_demo_plan_seed.sql:/docker-entrypoint-initdb.d/03_demo_plan_seed.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U logscope_dev -d logscope"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  api:
+    image: logscope-week8:local
+    build:
+      context: .
+      dockerfile: Dockerfile.hafta8
+      args:
+        SKLEARN_VERSION: ${LOGSCOPE_SKLEARN_VERSION:-}
+        NUMPY_VERSION: ${LOGSCOPE_NUMPY_VERSION:-}
+        JOBLIB_VERSION: ${LOGSCOPE_JOBLIB_VERSION:-}
+    environment: &app_env
+      LOGSCOPE_DB_PASSWORD: ${LOGSCOPE_DB_PASSWORD:?Set private password}
+      LOGSCOPE_DEMO_PASSWORD: ${LOGSCOPE_DEMO_PASSWORD:?Set private demo password}
+      LOGSCOPE_DEMO_MODE: ${LOGSCOPE_DEMO_MODE:-1}
+      LOGSCOPE_HTTPS: ${LOGSCOPE_HTTPS:-0}
+      LOGSCOPE_ALLOWED_ORIGINS: ${LOGSCOPE_ALLOWED_ORIGINS:-http://127.0.0.1:8000,http://localhost:8000}
+      LOGSCOPE_AUTO_ANALYZE: ${LOGSCOPE_AUTO_ANALYZE:-0}
+      LOGSCOPE_WORKER_MODEL: ${LOGSCOPE_WORKER_MODEL:-reference}
+    volumes: &artifacts
+      - ./reports:/app/reports:ro
+      - ./models:/app/models:ro
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    restart: unless-stopped
+  worker:
+    image: logscope-week8:local
+    command: ["python","-m","scripts.container_entry","worker"]
+    profiles: ["worker"]
+    environment: *app_env
+    volumes: *artifacts
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+  django:
+    build:
+      context: .
+      dockerfile: Dockerfile.django
+    profiles: ["traffic-test"]
+    environment:
+      LOGSCOPE_JSONL_PATH: /app/logs/access.jsonl
+      LOGSCOPE_DJANGO_DB_PATH: /app/logs/django_local.sqlite3
+      LOGSCOPE_ENABLE_ANOMALY_ENDPOINTS: ${LOGSCOPE_ENABLE_ANOMALY_ENDPOINTS:-0}
+      LOGSCOPE_DJANGO_SECRET: ${LOGSCOPE_DJANGO_SECRET:?Set private Django secret}
+    ports: ["127.0.0.1:8001:8001"]
+    volumes:
+      - traffic_logs:/app/logs
+volumes:
+  pg_data:
+  traffic_logs:

@@ -1,0 +1,39 @@
+{
+  "candidate_only": true,
+  "v11_sha256": "f9074fc250612c463b751f245dfba7bdae712ddf476700f9115d02e3d5c1ea34",
+  "runtime": {
+    "scikit_learn": "1.9.1",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0"
+  },
+  "files": {
+    ".dockerignore": "38348b82309234a5507d1af3bed2c4cc284b161b565102b0173ceb38e27bddd2",
+    "Dockerfile": "90475b625f96345ab586ffb0b7221d754661f0530c9ab10146e3876fd351318d",
+    "backend/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/analysis.py": "d9480568d7a94c0f8a75bc7de3b6d783c34a6f99d826c9ec4cc80e871324f6c3",
+    "backend/event_contract.py": "6d17043bbed29f774b0af8a45a33991415ace27a151b9c9c923f35719c443c01",
+    "backend/fullstack.py": "068383316cab5f49acdbf2ee31ce4daddee30482439e2f80c88409e143a1713d",
+    "backend/research_pg.py": "1d7a1c37ef949b56f019ab126556bd9ce92fd02ed9bac9dee95c202d744fedef",
+    "backend/research_training.py": "78a9bf958ca41bae70f0c344eac6695270fca7ef69db83bf801b88dbc33fa0a4",
+    "backend/resumable.py": "6127d4e10da7b7e42ef3f90582e534bd8c2a9fd999a8292d5901f9de314c0ed6",
+    "backend/submission_evidence.py": "09ef293e56dc53372e346cd1dcc4341ea95ff21a7623d467f47b33826e0aa697",
+    "backend/v11_registry.py": "f4b656a8b8215776d44b1e2cc4485dbda335a9e3b43ee2b46276b8a6291e88bb",
+    "db/01_research_core.sql": "080ab9815055156a94ed06f203fb81777b607cb634680868f761283dc2c546fa",
+    "db/02_product_extensions.sql": "1f8aa043e44a28a5dda171e76292754399a7a08fb7c8151f40bef0bc98a30d8c",
+    "db/03_demo_plan_seed.sql": "5c86a40c980fe9daf574f5dfc1e9bed88bfd7fd26168c054a598d17245759fd2",
+    "frontend/dist/assets/index-BZ6qMAcP.css": "2404f38e96b44dd8d8a6fe4f9d01e16f86c9e8c53dbf8f8249a9a17331c008f2",
+    "frontend/dist/assets/index-CxZ6xUJY.js": "27d47d0a32ac92e3987a67f6a0168446ead2227bd88e3ca9b5a3784b47fd40f2",
+    "frontend/dist/index.html": "ce109d1a53a588d6497f9f51e66021620d439daabad5425bf8aef41f0ce95f44",
+    "frontend/dist/kullanici-kilavuzu.html": "c3c8fed0ee0ab3d067185d26f7919a0e7fa2db80c3bb114f2b18c3edc8d532a0",
+    "models/hafta7_v11/research_week6.joblib": "f9074fc250612c463b751f245dfba7bdae712ddf476700f9115d02e3d5c1ea34",
+    "reports/hafta07_10/v11/acceptance.json": "4b1c7f5c8974b9d2d8e6ba11ea240cb03c2b729cd6e85238600c8e6c03b3e93e",
+    "reports/hafta07_10/v11/data_gate.json": "100b68458e19a354b5448da577cab6874e7914de25707299b7fc5cf3fad28536",
+    "reports/hafta07_10/v11/selected_model/model_comparison.json": "b6f04b42ee996922e5e451dfcb0671efe936eae45d832e89f658115b4e2e561f",
+    "requirements-railway.txt": "e8e8090e880f558a1e67e52fcda71408d3f5979aac9dabf71c2e4df5694265d7",
+    "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/analysis_worker.py": "16b5d7425752994b962f35b2850ba153b552a6be159ec34861f7d17487e689db",
+    "scripts/apply_postgres_migrations.py": "fb9e3cc181217a86cdc2f559823f000190a7fc4b9f492afe191360d021742c09",
+    "scripts/railway_entry.py": "55a46d2fb48567ae929ed6e58cfe3a55d40a1f1aee05593338d0df4c5d71276f"
+  },
+  "note": "Fresh candidate inventory; not a new deployment or runtime verification."
+}
