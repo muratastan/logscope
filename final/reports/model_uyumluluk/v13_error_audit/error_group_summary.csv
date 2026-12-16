@@ -1,0 +1,6 @@
+group,windows,median_requests,median_positive_events,median_distinct_routes,median_client_proxies,mean_4xx_rate,mean_5xx_rate
+A0_detected,101,35.0,3.0,27.0,3.0,0.011404829171716277,0.0
+all_models_missed,67,10.0,3.0,6.0,3.0,0.021009131830027353,0.0
+all_normal,1532,4.0,0.0,2.0,2.0,0.004805348408481568,0.0
+any_false_alarm,235,9.0,0.0,6.0,3.0,0.13573949358154833,0.0
+other_model_detected,66,10.0,2.0,6.0,4.0,0.21980198698113138,0.0

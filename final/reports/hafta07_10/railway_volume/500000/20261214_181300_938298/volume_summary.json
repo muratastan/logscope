@@ -1,0 +1,668 @@
+{
+  "target_event_count": 500000,
+  "baseline_event_count": 120000,
+  "source_prefix_sha256": "547fc3c611e8aa56848ffaff07430f4b7d9c385d3932c5d7ab5aa67c51a95ed9",
+  "new_source_sha256": "374c6f8a578e1431fd596af697c35c0e07cb86037434af27866d56bc22d614ce",
+  "source_kind": "historical_controlled_django_locust_http_replay",
+  "batch_manifest": [
+    {
+      "index": 1,
+      "stage_index": 1,
+      "records": 10000,
+      "sha256": "935ae9506d7ca82b66549a2f4a9377de3a7a103c8f127d3fddbdf1983d6c8b3e",
+      "bytes": 2593859,
+      "old": true,
+      "filename": "logscope_volume120k_01_935ae9506d7c.jsonl"
+    },
+    {
+      "index": 2,
+      "stage_index": 2,
+      "records": 20000,
+      "sha256": "bdc34239d9e0db565abe035f7b371cfcef754df433495d97cbe920861cc783ac",
+      "bytes": 5187852,
+      "old": true,
+      "filename": "logscope_volume120k_02_bdc34239d9e0.jsonl"
+    },
+    {
+      "index": 3,
+      "stage_index": 3,
+      "records": 20000,
+      "sha256": "493347eea4be331f3b717dc9430626d2a22cde53fd7936aed236d59a6ff4b913",
+      "bytes": 5209318,
+      "old": true,
+      "filename": "logscope_volume120k_03_493347eea4be.jsonl"
+    },
+    {
+      "index": 4,
+      "stage_index": 4,
+      "records": 20000,
+      "sha256": "910d2c40946e004f69fcdd1acf86278cf55872aa566dcae4bcbfa7f260af33d8",
+      "bytes": 5171279,
+      "old": true,
+      "filename": "logscope_volume120k_04_910d2c40946e.jsonl"
+    },
+    {
+      "index": 5,
+      "stage_index": 5,
+      "records": 20000,
+      "sha256": "ab187e9628fa292f3e9405566cf36baebd478fa1f3c39c8393e085f740920c0a",
+      "bytes": 5147802,
+      "old": true,
+      "filename": "logscope_volume120k_05_ab187e9628fa.jsonl"
+    },
+    {
+      "index": 6,
+      "stage_index": 6,
+      "records": 20000,
+      "sha256": "e965f1155327966e1043f7a045991b7d92f54feeb6fd31d2cc469a59cebca82b",
+      "bytes": 5217613,
+      "old": true,
+      "filename": "logscope_volume120k_06_e965f1155327.jsonl"
+    },
+    {
+      "index": 7,
+      "stage_index": 7,
+      "records": 4040,
+      "sha256": "daad246cf63b12b09f5c1a420edb653e4a2b803c5e1e38b8fa9e22e8afaeccf2",
+      "bytes": 1050041,
+      "old": true,
+      "filename": "logscope_volume120k_07_daad246cf63b.jsonl"
+    },
+    {
+      "index": 8,
+      "stage_index": 1,
+      "records": 20000,
+      "sha256": "99c3929f12be2496ee0ce0c55ed2ce9a8c6e30c51488fbcd431ed7fe819981e1",
+      "bytes": 5241608,
+      "old": false,
+      "filename": "logscope_volume500k_01_99c3929f12be.jsonl"
+    },
+    {
+      "index": 9,
+      "stage_index": 2,
+      "records": 20000,
+      "sha256": "8ea902231285ba2f6d2c22b2904d4a9e226e83333a9fcd4340c523b12b86ad63",
+      "bytes": 5273322,
+      "old": false,
+      "filename": "logscope_volume500k_02_8ea902231285.jsonl"
+    },
+    {
+      "index": 10,
+      "stage_index": 3,
+      "records": 20000,
+      "sha256": "53da74f8f25ec9c1e5492c05922a1887ae5eb291a29c2a614dd2f5f118b3cadb",
+      "bytes": 5257667,
+      "old": false,
+      "filename": "logscope_volume500k_03_53da74f8f25e.jsonl"
+    },
+    {
+      "index": 11,
+      "stage_index": 4,
+      "records": 20000,
+      "sha256": "f67fe82d23e5f5bf5f3c9d1d2e0330a1f61a51751d6c8feae1f561a1ca780038",
+      "bytes": 5257755,
+      "old": false,
+      "filename": "logscope_volume500k_04_f67fe82d23e5.jsonl"
+    },
+    {
+      "index": 12,
+      "stage_index": 5,
+      "records": 20000,
+      "sha256": "cd7bdf706969bcad6835ae1d1128d26db358740825f0cce81faa164aa86607ac",
+      "bytes": 5257666,
+      "old": false,
+      "filename": "logscope_volume500k_05_cd7bdf706969.jsonl"
+    },
+    {
+      "index": 13,
+      "stage_index": 6,
+      "records": 20000,
+      "sha256": "6cbddc97b9c353f6352dd13ac14dc3bf345786d6d081b60c8fa448cce4e4028c",
+      "bytes": 5210620,
+      "old": false,
+      "filename": "logscope_volume500k_06_6cbddc97b9c3.jsonl"
+    },
+    {
+      "index": 14,
+      "stage_index": 7,
+      "records": 20000,
+      "sha256": "a64b16526370cebfc245ce283d9d1ce8f2fd1a211ea2a41264091a2d62f523db",
+      "bytes": 5197733,
+      "old": false,
+      "filename": "logscope_volume500k_07_a64b16526370.jsonl"
+    },
+    {
+      "index": 15,
+      "stage_index": 8,
+      "records": 20000,
+      "sha256": "26fdee2e178dcdc2b518d7d4565ba2b0f107d880bf424df19a2aba16b78a8876",
+      "bytes": 5197726,
+      "old": false,
+      "filename": "logscope_volume500k_08_26fdee2e178d.jsonl"
+    },
+    {
+      "index": 16,
+      "stage_index": 9,
+      "records": 20000,
+      "sha256": "5e3790e4a8c02f19f113f830a3c1d83a20b3ca195c10752fc649cf25fb31ba31",
+      "bytes": 5197785,
+      "old": false,
+      "filename": "logscope_volume500k_09_5e3790e4a8c0.jsonl"
+    },
+    {
+      "index": 17,
+      "stage_index": 10,
+      "records": 20000,
+      "sha256": "4b8424689244741e7ff7531a8f587acbce6553df06bfac81d98f33b3cd759ade",
+      "bytes": 5197775,
+      "old": false,
+      "filename": "logscope_volume500k_10_4b8424689244.jsonl"
+    },
+    {
+      "index": 18,
+      "stage_index": 11,
+      "records": 20000,
+      "sha256": "cdcfa805cd63b78edb3428243823cf6a2f047322e64a84ef9a120f765c0b2c04",
+      "bytes": 5198301,
+      "old": false,
+      "filename": "logscope_volume500k_11_cdcfa805cd63.jsonl"
+    },
+    {
+      "index": 19,
+      "stage_index": 12,
+      "records": 20000,
+      "sha256": "73a5391709bbd8984747c637f5b0cd874f17ab214969aa47f7d2b885008a07c3",
+      "bytes": 5198462,
+      "old": false,
+      "filename": "logscope_volume500k_12_73a5391709bb.jsonl"
+    },
+    {
+      "index": 20,
+      "stage_index": 13,
+      "records": 20000,
+      "sha256": "e5241166b9fcce11fa69f4a6f562cf3c69703f7b09646a3f99e55d0c2e93c85d",
+      "bytes": 5187773,
+      "old": false,
+      "filename": "logscope_volume500k_13_e5241166b9fc.jsonl"
+    },
+    {
+      "index": 21,
+      "stage_index": 14,
+      "records": 20000,
+      "sha256": "f70a4aab9c6ab86c7b78fb564af794a3c3951484e042d4a404825d83b9c26b9b",
+      "bytes": 5173401,
+      "old": false,
+      "filename": "logscope_volume500k_14_f70a4aab9c6a.jsonl"
+    },
+    {
+      "index": 22,
+      "stage_index": 15,
+      "records": 20000,
+      "sha256": "5c3aeb619a162add245c030aeb3c146c593e0f0ede9a1357a10d6abd969a02fe",
+      "bytes": 5147766,
+      "old": false,
+      "filename": "logscope_volume500k_15_5c3aeb619a16.jsonl"
+    },
+    {
+      "index": 23,
+      "stage_index": 16,
+      "records": 20000,
+      "sha256": "872c5ee01fd6d34166145e690c313f30d9ba7aac55f5a1917f57c48b6f10275b",
+      "bytes": 5185924,
+      "old": false,
+      "filename": "logscope_volume500k_16_872c5ee01fd6.jsonl"
+    },
+    {
+      "index": 24,
+      "stage_index": 17,
+      "records": 20000,
+      "sha256": "3d1a6efb1cf92d010e957e858c248f66c09a9623dff7a1b83ed4f598a53af25d",
+      "bytes": 5234497,
+      "old": false,
+      "filename": "logscope_volume500k_17_3d1a6efb1cf9.jsonl"
+    },
+    {
+      "index": 25,
+      "stage_index": 18,
+      "records": 20000,
+      "sha256": "db4f4b5d9afa8ed4185ce558dcd49bbb9795fb4a427412652c39cfde75df37ee",
+      "bytes": 5255234,
+      "old": false,
+      "filename": "logscope_volume500k_18_db4f4b5d9afa.jsonl"
+    },
+    {
+      "index": 26,
+      "stage_index": 19,
+      "records": 20000,
+      "sha256": "d272150d77f92d56051c2b9842f640570281a89a09e757282c0d6b4f8d86d1c4",
+      "bytes": 5257692,
+      "old": false,
+      "filename": "logscope_volume500k_19_d272150d77f9.jsonl"
+    }
+  ],
+  "verified_batches": [
+    {
+      "index": 1,
+      "stage_index": 1,
+      "records": 10000,
+      "sha256": "935ae9506d7ca82b66549a2f4a9377de3a7a103c8f127d3fddbdf1983d6c8b3e",
+      "bytes": 2593859,
+      "old": true,
+      "filename": "logscope_volume120k_01_935ae9506d7c.jsonl",
+      "batch_id": 3,
+      "upload_seconds": null,
+      "job": {
+        "id": 2,
+        "batch_id": 3,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 4,
+        "error_code": null,
+        "created_at": "2026-12-14T13:48:02.771194+00:00",
+        "updated_at": "2026-12-14T13:48:06.894075+00:00"
+      }
+    },
+    {
+      "index": 2,
+      "stage_index": 2,
+      "records": 20000,
+      "sha256": "bdc34239d9e0db565abe035f7b371cfcef754df433495d97cbe920861cc783ac",
+      "bytes": 5187852,
+      "old": true,
+      "filename": "logscope_volume120k_02_bdc34239d9e0.jsonl",
+      "batch_id": 4,
+      "upload_seconds": null,
+      "job": {
+        "id": 3,
+        "batch_id": 4,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 5,
+        "error_code": null,
+        "created_at": "2026-12-14T13:48:19.721951+00:00",
+        "updated_at": "2026-12-14T13:48:25.313747+00:00"
+      }
+    },
+    {
+      "index": 3,
+      "stage_index": 3,
+      "records": 20000,
+      "sha256": "493347eea4be331f3b717dc9430626d2a22cde53fd7936aed236d59a6ff4b913",
+      "bytes": 5209318,
+      "old": true,
+      "filename": "logscope_volume120k_03_493347eea4be.jsonl",
+      "batch_id": 5,
+      "upload_seconds": null,
+      "job": {
+        "id": 4,
+        "batch_id": 5,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 6,
+        "error_code": null,
+        "created_at": "2026-12-14T13:48:36.928623+00:00",
+        "updated_at": "2026-12-14T13:48:41.511174+00:00"
+      }
+    },
+    {
+      "index": 4,
+      "stage_index": 4,
+      "records": 20000,
+      "sha256": "910d2c40946e004f69fcdd1acf86278cf55872aa566dcae4bcbfa7f260af33d8",
+      "bytes": 5171279,
+      "old": true,
+      "filename": "logscope_volume120k_04_910d2c40946e.jsonl",
+      "batch_id": 6,
+      "upload_seconds": null,
+      "job": {
+        "id": 5,
+        "batch_id": 6,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 7,
+        "error_code": null,
+        "created_at": "2026-12-14T13:48:55.444313+00:00",
+        "updated_at": "2026-12-14T13:48:57.428746+00:00"
+      }
+    },
+    {
+      "index": 5,
+      "stage_index": 5,
+      "records": 20000,
+      "sha256": "ab187e9628fa292f3e9405566cf36baebd478fa1f3c39c8393e085f740920c0a",
+      "bytes": 5147802,
+      "old": true,
+      "filename": "logscope_volume120k_05_ab187e9628fa.jsonl",
+      "batch_id": 7,
+      "upload_seconds": null,
+      "job": {
+        "id": 6,
+        "batch_id": 7,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 8,
+        "error_code": null,
+        "created_at": "2026-12-14T13:49:13.939585+00:00",
+        "updated_at": "2026-12-14T13:49:18.436567+00:00"
+      }
+    },
+    {
+      "index": 6,
+      "stage_index": 6,
+      "records": 20000,
+      "sha256": "e965f1155327966e1043f7a045991b7d92f54feeb6fd31d2cc469a59cebca82b",
+      "bytes": 5217613,
+      "old": true,
+      "filename": "logscope_volume120k_06_e965f1155327.jsonl",
+      "batch_id": 8,
+      "upload_seconds": null,
+      "job": {
+        "id": 7,
+        "batch_id": 8,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 9,
+        "error_code": null,
+        "created_at": "2026-12-14T13:49:33.892648+00:00",
+        "updated_at": "2026-12-14T13:49:40.253647+00:00"
+      }
+    },
+    {
+      "index": 7,
+      "stage_index": 7,
+      "records": 4040,
+      "sha256": "daad246cf63b12b09f5c1a420edb653e4a2b803c5e1e38b8fa9e22e8afaeccf2",
+      "bytes": 1050041,
+      "old": true,
+      "filename": "logscope_volume120k_07_daad246cf63b.jsonl",
+      "batch_id": 9,
+      "upload_seconds": null,
+      "job": {
+        "id": 8,
+        "batch_id": 9,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 10,
+        "error_code": null,
+        "created_at": "2026-12-14T13:49:46.443584+00:00",
+        "updated_at": "2026-12-14T13:49:50.541181+00:00"
+      }
+    },
+    {
+      "index": 8,
+      "stage_index": 1,
+      "records": 20000,
+      "sha256": "99c3929f12be2496ee0ce0c55ed2ce9a8c6e30c51488fbcd431ed7fe819981e1",
+      "bytes": 5241608,
+      "old": false,
+      "filename": "logscope_volume500k_01_99c3929f12be.jsonl",
+      "batch_id": 10,
+      "upload_seconds": 12.906,
+      "job": {
+        "id": 9,
+        "batch_id": 10,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 11,
+        "error_code": null,
+        "created_at": "2026-12-14T15:15:24.755960+00:00",
+        "updated_at": "2026-12-14T15:15:34.159582+00:00"
+      }
+    },
+    {
+      "index": 9,
+      "stage_index": 2,
+      "records": 20000,
+      "sha256": "8ea902231285ba2f6d2c22b2904d4a9e226e83333a9fcd4340c523b12b86ad63",
+      "bytes": 5273322,
+      "old": false,
+      "filename": "logscope_volume500k_02_8ea902231285.jsonl",
+      "batch_id": 11,
+      "upload_seconds": 11.687,
+      "job": {
+        "id": 10,
+        "batch_id": 11,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 12,
+        "error_code": null,
+        "created_at": "2026-12-14T15:15:51.026226+00:00",
+        "updated_at": "2026-12-14T15:15:55.368915+00:00"
+      }
+    },
+    {
+      "index": 10,
+      "stage_index": 3,
+      "records": 20000,
+      "sha256": "53da74f8f25ec9c1e5492c05922a1887ae5eb291a29c2a614dd2f5f118b3cadb",
+      "bytes": 5257667,
+      "old": false,
+      "filename": "logscope_volume500k_03_53da74f8f25e.jsonl",
+      "batch_id": 12,
+      "upload_seconds": 14.797,
+      "job": {
+        "id": 11,
+        "batch_id": 12,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 13,
+        "error_code": null,
+        "created_at": "2026-12-14T15:16:15.592020+00:00",
+        "updated_at": "2026-12-14T15:16:22.004456+00:00"
+      }
+    },
+    {
+      "index": 11,
+      "stage_index": 4,
+      "records": 20000,
+      "sha256": "f67fe82d23e5f5bf5f3c9d1d2e0330a1f61a51751d6c8feae1f561a1ca780038",
+      "bytes": 5257755,
+      "old": false,
+      "filename": "logscope_volume500k_04_f67fe82d23e5.jsonl",
+      "batch_id": 13,
+      "upload_seconds": 19.844,
+      "job": {
+        "id": 12,
+        "batch_id": 13,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 14,
+        "error_code": null,
+        "created_at": "2026-12-14T15:16:50.175280+00:00",
+        "updated_at": "2026-12-14T15:16:53.425946+00:00"
+      }
+    },
+    {
+      "index": 12,
+      "stage_index": 5,
+      "records": 20000,
+      "sha256": "cd7bdf706969bcad6835ae1d1128d26db358740825f0cce81faa164aa86607ac",
+      "bytes": 5257666,
+      "old": false,
+      "filename": "logscope_volume500k_05_cd7bdf706969.jsonl",
+      "batch_id": 14,
+      "upload_seconds": 14.375,
+      "job": {
+        "id": 13,
+        "batch_id": 14,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 15,
+        "error_code": null,
+        "created_at": "2026-12-14T15:21:02.711635+00:00",
+        "updated_at": "2026-12-14T15:21:06.045057+00:00"
+      }
+    },
+    {
+      "index": 13,
+      "stage_index": 6,
+      "records": 20000,
+      "sha256": "6cbddc97b9c353f6352dd13ac14dc3bf345786d6d081b60c8fa448cce4e4028c",
+      "bytes": 5210620,
+      "old": false,
+      "filename": "logscope_volume500k_06_6cbddc97b9c3.jsonl",
+      "batch_id": 15,
+      "upload_seconds": 16.953,
+      "job": {
+        "id": 14,
+        "batch_id": 15,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 16,
+        "error_code": null,
+        "created_at": "2026-12-14T15:21:28.993282+00:00",
+        "updated_at": "2026-12-14T15:21:33.284511+00:00"
+      }
+    },
+    {
+      "index": 14,
+      "stage_index": 7,
+      "records": 20000,
+      "sha256": "a64b16526370cebfc245ce283d9d1ce8f2fd1a211ea2a41264091a2d62f523db",
+      "bytes": 5197733,
+      "old": false,
+      "filename": "logscope_volume500k_07_a64b16526370.jsonl",
+      "batch_id": 16,
+      "upload_seconds": 10.531,
+      "job": {
+        "id": 15,
+        "batch_id": 16,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 17,
+        "error_code": null,
+        "created_at": "2026-12-14T15:21:48.990693+00:00",
+        "updated_at": "2026-12-14T15:21:55.031792+00:00"
+      }
+    },
+    {
+      "index": 15,
+      "stage_index": 8,
+      "records": 20000,
+      "sha256": "26fdee2e178dcdc2b518d7d4565ba2b0f107d880bf424df19a2aba16b78a8876",
+      "bytes": 5197726,
+      "old": false,
+      "filename": "logscope_volume500k_08_26fdee2e178d.jsonl",
+      "batch_id": 17,
+      "upload_seconds": 15.5,
+      "job": {
+        "id": 16,
+        "batch_id": 17,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 18,
+        "error_code": null,
+        "created_at": "2026-12-14T15:22:13.908715+00:00",
+        "updated_at": "2026-12-14T15:22:16.244734+00:00"
+      }
+    },
+    {
+      "index": 16,
+      "stage_index": 9,
+      "records": 20000,
+      "sha256": "5e3790e4a8c02f19f113f830a3c1d83a20b3ca195c10752fc649cf25fb31ba31",
+      "bytes": 5197785,
+      "old": false,
+      "filename": "logscope_volume500k_09_5e3790e4a8c0.jsonl",
+      "batch_id": 18,
+      "upload_seconds": 29.14,
+      "job": {
+        "id": 17,
+        "batch_id": 18,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 19,
+        "error_code": null,
+        "created_at": "2026-12-14T15:22:52.776766+00:00",
+        "updated_at": "2026-12-14T15:22:58.503362+00:00"
+      }
+    },
+    {
+      "index": 17,
+      "stage_index": 10,
+      "records": 20000,
+      "sha256": "4b8424689244741e7ff7531a8f587acbce6553df06bfac81d98f33b3cd759ade",
+      "bytes": 5197775,
+      "old": false,
+      "filename": "logscope_volume500k_10_4b8424689244.jsonl",
+      "batch_id": 19,
+      "upload_seconds": 12.343,
+      "job": {
+        "id": 18,
+        "batch_id": 19,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 20,
+        "error_code": null,
+        "created_at": "2026-12-14T15:28:26.463143+00:00",
+        "updated_at": "2026-12-14T15:28:32.209494+00:00"
+      }
+    },
+    {
+      "index": 18,
+      "stage_index": 11,
+      "records": 20000,
+      "sha256": "cdcfa805cd63b78edb3428243823cf6a2f047322e64a84ef9a120f765c0b2c04",
+      "bytes": 5198301,
+      "old": false,
+      "filename": "logscope_volume500k_11_cdcfa805cd63.jsonl",
+      "batch_id": 20,
+      "upload_seconds": 12.297,
+      "job": {
+        "id": 19,
+        "batch_id": 20,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 21,
+        "error_code": null,
+        "created_at": "2026-12-14T15:28:48.211183+00:00",
+        "updated_at": "2026-12-14T15:28:53.023007+00:00"
+      }
+    },
+    {
+      "index": 19,
+      "stage_index": 12,
+      "records": 20000,
+      "sha256": "73a5391709bbd8984747c637f5b0cd874f17ab214969aa47f7d2b885008a07c3",
+      "bytes": 5198462,
+      "old": false,
+      "filename": "logscope_volume500k_12_73a5391709bb.jsonl",
+      "batch_id": 21,
+      "upload_seconds": 12.828,
+      "job": {
+        "id": 20,
+        "batch_id": 21,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 22,
+        "error_code": null,
+        "created_at": "2026-12-14T15:29:10.270331+00:00",
+        "updated_at": "2026-12-14T15:29:14.010947+00:00"
+      }
+    }
+  ],
+  "status": "INCOMPLETE",
+  "start_event_count": 120000,
+  "current_event_count": 360000,
+  "stop_reason": "POST /api/ingest: HTTP 500; no automatic retry.",
+  "elapsed_seconds": 993.41
+}

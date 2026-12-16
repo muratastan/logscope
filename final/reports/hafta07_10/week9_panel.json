@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "storage": "postgresql",
+  "fixture_events": 142726,
+  "samples": 10,
+  "seconds": [
+    1.874836699993466,
+    4.921481700002914,
+    4.895709100004751,
+    4.374087300006067,
+    5.931559000004199,
+    5.410497300006682,
+    5.950058499991428,
+    7.92616299999645,
+    5.4087767000019085,
+    5.4147088000027
+  ],
+  "p95_seconds": 7.036915974994188,
+  "javascript_errors": [],
+  "scope": "Actual built React browser DOM after committed upload; sequential, separate from API load."
+}

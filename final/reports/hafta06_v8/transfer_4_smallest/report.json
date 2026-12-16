@@ -1,0 +1,208 @@
+{
+  "archive_md5": "b1925ff7f043c391d501cfd404e0df10",
+  "archive_sha256": "4e0aa82b126ef687a967b1086f449dd4b0aaf78774197bbc4b2082a944878dcf",
+  "model_sha256": "0bb19a390810c054cf5368c274a8db1e9c81757a325c11bdc37c90922c971604",
+  "model": "X V7 frozen portable HGB (not B2)",
+  "thresholds": {
+    "minute": 0.537505375276732,
+    "request": 0.30750965826346277
+  },
+  "selected_members": 8,
+  "smallest_hosts": 4,
+  "selected_uncompressed_bytes": 66460942,
+  "counts": {
+    "raw_lines": 321502,
+    "events": 321502,
+    "positive_events": 25141
+  },
+  "label_counts_by_rule": {
+    "dir_scan": 8,
+    "bruteforce_login_web": 24995,
+    "file_inclusion": 138
+  },
+  "vhosts": {
+    "minutes": {
+      "tn": 21989,
+      "fp": 19,
+      "fn": 17063,
+      "tp": 5,
+      "n": 39076,
+      "f1": 0.0005850690381465013,
+      "fpr": 0.0008633224282079244,
+      "recall": 0.0002929458636044059,
+      "precision": 0.20833333333333334,
+      "both_targets": false
+    },
+    "requests": {
+      "tn": 295842,
+      "fp": 519,
+      "fn": 25140,
+      "tp": 1,
+      "n": 321502,
+      "f1": 7.793928529675383e-05,
+      "fpr": 0.0017512425724032514,
+      "recall": 3.9775665248001276e-05,
+      "precision": 0.0019230769230769232,
+      "both_targets": false
+    },
+    "start": "2025-03-15T15:29+00:00",
+    "end": "2025-05-01T00:21+00:00"
+  },
+  "all_access": {
+    "minutes": {
+      "tn": 21989,
+      "fp": 19,
+      "fn": 17063,
+      "tp": 5,
+      "n": 39076,
+      "f1": 0.0005850690381465013,
+      "fpr": 0.0008633224282079244,
+      "recall": 0.0002929458636044059,
+      "precision": 0.20833333333333334,
+      "both_targets": false
+    },
+    "requests": {
+      "tn": 295842,
+      "fp": 519,
+      "fn": 25140,
+      "tp": 1,
+      "n": 321502,
+      "f1": 7.793928529675383e-05,
+      "fpr": 0.0017512425724032514,
+      "recall": 3.9775665248001276e-05,
+      "precision": 0.0019230769230769232,
+      "both_targets": false
+    },
+    "start": "2025-03-15T15:29+00:00",
+    "end": "2025-05-01T00:21+00:00"
+  },
+  "by_host": {
+    "lab-sub3.sub9.domain1.com": {
+      "minutes": {
+        "tn": 22635,
+        "fp": 2,
+        "fn": 2,
+        "tp": 0,
+        "n": 22639,
+        "f1": 0.0,
+        "fpr": 8.835092989353712e-05,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 62646,
+        "fp": 8,
+        "fn": 2,
+        "tp": 0,
+        "n": 62656,
+        "f1": 0.0,
+        "fpr": 0.00012768538321575638,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "sub3.sub14.domain1.com": {
+      "minutes": {
+        "tn": 32386,
+        "fp": 6,
+        "fn": 3,
+        "tp": 0,
+        "n": 32395,
+        "f1": 0.0,
+        "fpr": 0.00018523092121511484,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 86238,
+        "fp": 461,
+        "fn": 4,
+        "tp": 0,
+        "n": 86703,
+        "f1": 0.0,
+        "fpr": 0.00531724702707067,
+        "recall": 0.0,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    },
+    "sub5.domain1.com": {
+      "minutes": {
+        "tn": 6873,
+        "fp": 14,
+        "fn": 17062,
+        "tp": 3,
+        "n": 23952,
+        "f1": 0.00035124692658939234,
+        "fpr": 0.0020328154493974154,
+        "recall": 0.00017579841781423968,
+        "precision": 0.17647058823529413,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 80741,
+        "fp": 49,
+        "fn": 25134,
+        "tp": 1,
+        "n": 105925,
+        "f1": 7.941234862021044e-05,
+        "fpr": 0.0006065107067706399,
+        "recall": 3.9785160135269546e-05,
+        "precision": 0.02,
+        "both_targets": false
+      }
+    },
+    "sub6.domain1.com": {
+      "minutes": {
+        "tn": 25619,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0,
+        "n": 25619,
+        "f1": null,
+        "fpr": 0.0,
+        "recall": null,
+        "precision": null,
+        "both_targets": false
+      },
+      "requests": {
+        "tn": 66217,
+        "fp": 1,
+        "fn": 0,
+        "tp": 0,
+        "n": 66218,
+        "f1": 0.0,
+        "fpr": 1.5101633996798454e-05,
+        "recall": null,
+        "precision": 0.0,
+        "both_targets": false
+      }
+    }
+  },
+  "excluded_non_http_rules": [
+    "bruteforce_login_server_attempt",
+    "bruteforce_login_success",
+    "change_ownership_1",
+    "change_ownership_2",
+    "change_permissions_1",
+    "change_permissions_2",
+    "list_file",
+    "make_directory_1",
+    "make_directory_2",
+    "make_files_1",
+    "make_files_2",
+    "password_change",
+    "read_file",
+    "restart_service",
+    "ssh_login_success"
+  ],
+  "limitations": [
+    "Direct HTTP adaptation of source log2timeline rules: moderate raw-line literal matches, strict explicit HTTP fields; unmatched = rule-negative, not verified benign.",
+    "No Y fit or threshold tuning; frozen X HGB is supervised comparator, not B2.",
+    "Observed minutes only; management/server combined separately from virtual hosts. Invalid rows counted and excluded. No exact deduplication across log rotations.",
+    "No raw identifiers or request targets exported."
+  ]
+}

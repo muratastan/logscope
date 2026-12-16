@@ -1,0 +1,202 @@
+{
+  "target_event_count": 120000,
+  "baseline_event_count": 5960,
+  "source_prefix_sha256": "e20320082bebbf65eb834c047b485a906505c6821139a4f37eb7d27b139069e2",
+  "source_kind": "historical_controlled_django_locust_http_replay",
+  "batch_manifest": [
+    {
+      "index": 1,
+      "records": 10000,
+      "sha256": "935ae9506d7ca82b66549a2f4a9377de3a7a103c8f127d3fddbdf1983d6c8b3e",
+      "filename": "logscope_volume120k_01_935ae9506d7c.jsonl"
+    },
+    {
+      "index": 2,
+      "records": 20000,
+      "sha256": "bdc34239d9e0db565abe035f7b371cfcef754df433495d97cbe920861cc783ac",
+      "filename": "logscope_volume120k_02_bdc34239d9e0.jsonl"
+    },
+    {
+      "index": 3,
+      "records": 20000,
+      "sha256": "493347eea4be331f3b717dc9430626d2a22cde53fd7936aed236d59a6ff4b913",
+      "filename": "logscope_volume120k_03_493347eea4be.jsonl"
+    },
+    {
+      "index": 4,
+      "records": 20000,
+      "sha256": "910d2c40946e004f69fcdd1acf86278cf55872aa566dcae4bcbfa7f260af33d8",
+      "filename": "logscope_volume120k_04_910d2c40946e.jsonl"
+    },
+    {
+      "index": 5,
+      "records": 20000,
+      "sha256": "ab187e9628fa292f3e9405566cf36baebd478fa1f3c39c8393e085f740920c0a",
+      "filename": "logscope_volume120k_05_ab187e9628fa.jsonl"
+    },
+    {
+      "index": 6,
+      "records": 20000,
+      "sha256": "e965f1155327966e1043f7a045991b7d92f54feeb6fd31d2cc469a59cebca82b",
+      "filename": "logscope_volume120k_06_e965f1155327.jsonl"
+    },
+    {
+      "index": 7,
+      "records": 4040,
+      "sha256": "daad246cf63b12b09f5c1a420edb653e4a2b803c5e1e38b8fa9e22e8afaeccf2",
+      "filename": "logscope_volume120k_07_daad246cf63b.jsonl"
+    }
+  ],
+  "verified_batches": [
+    {
+      "index": 1,
+      "records": 10000,
+      "sha256": "935ae9506d7ca82b66549a2f4a9377de3a7a103c8f127d3fddbdf1983d6c8b3e",
+      "filename": "logscope_volume120k_01_935ae9506d7c.jsonl",
+      "batch_id": 3,
+      "upload_seconds": 9.672,
+      "job": {
+        "id": 2,
+        "batch_id": 3,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 4,
+        "error_code": null,
+        "created_at": "2026-12-14T13:48:02.771194+00:00",
+        "updated_at": "2026-12-14T13:48:06.894075+00:00"
+      }
+    },
+    {
+      "index": 2,
+      "records": 20000,
+      "sha256": "bdc34239d9e0db565abe035f7b371cfcef754df433495d97cbe920861cc783ac",
+      "filename": "logscope_volume120k_02_bdc34239d9e0.jsonl",
+      "batch_id": 4,
+      "upload_seconds": 6.75,
+      "job": {
+        "id": 3,
+        "batch_id": 4,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 5,
+        "error_code": null,
+        "created_at": "2026-12-14T13:48:19.721951+00:00",
+        "updated_at": "2026-12-14T13:48:25.313747+00:00"
+      }
+    },
+    {
+      "index": 3,
+      "records": 20000,
+      "sha256": "493347eea4be331f3b717dc9430626d2a22cde53fd7936aed236d59a6ff4b913",
+      "filename": "logscope_volume120k_03_493347eea4be.jsonl",
+      "batch_id": 5,
+      "upload_seconds": 7.453,
+      "job": {
+        "id": 4,
+        "batch_id": 5,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 6,
+        "error_code": null,
+        "created_at": "2026-12-14T13:48:36.928623+00:00",
+        "updated_at": "2026-12-14T13:48:41.511174+00:00"
+      }
+    },
+    {
+      "index": 4,
+      "records": 20000,
+      "sha256": "910d2c40946e004f69fcdd1acf86278cf55872aa566dcae4bcbfa7f260af33d8",
+      "filename": "logscope_volume120k_04_910d2c40946e.jsonl",
+      "batch_id": 6,
+      "upload_seconds": 14.625,
+      "job": {
+        "id": 5,
+        "batch_id": 6,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 7,
+        "error_code": null,
+        "created_at": "2026-12-14T13:48:55.444313+00:00",
+        "updated_at": "2026-12-14T13:48:57.428746+00:00"
+      }
+    },
+    {
+      "index": 5,
+      "records": 20000,
+      "sha256": "ab187e9628fa292f3e9405566cf36baebd478fa1f3c39c8393e085f740920c0a",
+      "filename": "logscope_volume120k_05_ab187e9628fa.jsonl",
+      "batch_id": 7,
+      "upload_seconds": 8.656,
+      "job": {
+        "id": 6,
+        "batch_id": 7,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 8,
+        "error_code": null,
+        "created_at": "2026-12-14T13:49:13.939585+00:00",
+        "updated_at": "2026-12-14T13:49:18.436567+00:00"
+      }
+    },
+    {
+      "index": 6,
+      "records": 20000,
+      "sha256": "e965f1155327966e1043f7a045991b7d92f54feeb6fd31d2cc469a59cebca82b",
+      "filename": "logscope_volume120k_06_e965f1155327.jsonl",
+      "batch_id": 8,
+      "upload_seconds": 10.359,
+      "job": {
+        "id": 7,
+        "batch_id": 8,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 9,
+        "error_code": null,
+        "created_at": "2026-12-14T13:49:33.892648+00:00",
+        "updated_at": "2026-12-14T13:49:40.253647+00:00"
+      }
+    },
+    {
+      "index": 7,
+      "records": 4040,
+      "sha256": "daad246cf63b12b09f5c1a420edb653e4a2b803c5e1e38b8fa9e22e8afaeccf2",
+      "filename": "logscope_volume120k_07_daad246cf63b.jsonl",
+      "batch_id": 9,
+      "upload_seconds": 2.454,
+      "job": {
+        "id": 8,
+        "batch_id": 9,
+        "model_variant": "v11_live",
+        "status": "done",
+        "attempts": 1,
+        "analysis_id": 10,
+        "error_code": null,
+        "created_at": "2026-12-14T13:49:46.443584+00:00",
+        "updated_at": "2026-12-14T13:49:50.541181+00:00"
+      }
+    }
+  ],
+  "status": "PASS",
+  "start_event_count": 5960,
+  "current_event_count": 120000,
+  "final_event_count": 120000,
+  "final_unique_uids": 120000,
+  "unique_utc_minute_keys": 185,
+  "completed_volume_v11_jobs": 7,
+  "final_alarm_total": 74,
+  "single_request_smoke_ms": {
+    "/api/dashboard": 313.0,
+    "/api/alarms": 297.0,
+    "/api/traffic/windows": 1750.0,
+    "/api/data-quality": 484.0,
+    "/api/health": 516.0
+  },
+  "scope": "120k storage, unique UIDs, verified batch V11 jobs and sequential API smoke; not 20-user capacity, model accuracy or 1200-minute coverage.",
+  "elapsed_seconds": 140.28
+}

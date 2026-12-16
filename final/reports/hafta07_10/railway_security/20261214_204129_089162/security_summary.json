@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "passed": 27,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "HTTPS and database readiness",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "Header X-Content-Type-Options",
+      "status": "PASS"
+    },
+    {
+      "name": "Header X-Frame-Options",
+      "status": "PASS"
+    },
+    {
+      "name": "Header Referrer-Policy",
+      "status": "PASS"
+    },
+    {
+      "name": "Unauthenticated /api/session",
+      "status": "PASS",
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "Unauthenticated /api/dashboard",
+      "status": "PASS",
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "Unauthenticated /api/alarms",
+      "status": "PASS",
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "Unauthenticated /api/traffic/windows",
+      "status": "PASS",
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "Unauthenticated /api/data-quality",
+      "status": "PASS",
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "Unauthenticated /api/batches",
+      "status": "PASS",
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "Unauthenticated /api/analysis-jobs",
+      "status": "PASS",
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "Unauthenticated /api/team",
+      "status": "PASS",
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "Unauthenticated /api/settings",
+      "status": "PASS",
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "Unauthenticated /api/export/alarms.csv",
+      "status": "PASS",
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "Invalid session rejected",
+      "status": "PASS",
+      "detail": "HTTP 401"
+    },
+    {
+      "name": "Public registration guard",
+      "status": "PASS",
+      "detail": "HTTP 403"
+    },
+    {
+      "name": "Foreign-origin mutation guard",
+      "status": "PASS",
+      "detail": "HTTP 403"
+    },
+    {
+      "name": "Authorized login",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "Session cookie issued",
+      "status": "PASS"
+    },
+    {
+      "name": "Session cookie Secure",
+      "status": "PASS"
+    },
+    {
+      "name": "Session cookie HttpOnly",
+      "status": "PASS"
+    },
+    {
+      "name": "Session cookie SameSite",
+      "status": "PASS"
+    },
+    {
+      "name": "Owner workspace authentication",
+      "status": "PASS"
+    },
+    {
+      "name": "Session response omits secrets",
+      "status": "PASS"
+    },
+    {
+      "name": "V11 completed jobs retained",
+      "status": "PASS",
+      "detail": "completed=20"
+    },
+    {
+      "name": "Logout",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "name": "Revoked session rejected",
+      "status": "PASS",
+      "detail": "HTTP 401"
+    }
+  ],
+  "scope": "Bounded HTTPS/auth/session/headers/origin smoke only; not full OWASP, cross-tenant live verification, network exposure, or penetration testing."
+}

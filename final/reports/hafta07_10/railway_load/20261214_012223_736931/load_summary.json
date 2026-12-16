@@ -1,0 +1,22 @@
+{
+  "event_count": 5960,
+  "alarm_total": 33,
+  "auto_analyze_enabled": true,
+  "completed_v11_jobs": 1,
+  "target": "https://logscope.example.invalid",
+  "planned_users": 20,
+  "planned_seconds": 600,
+  "spawn_rate": 1,
+  "elapsed_seconds": 1108.03,
+  "locust_exit_code": 2,
+  "status": "INCOMPLETE",
+  "requests": 6662,
+  "failures": 0,
+  "failure_pct": 0.0,
+  "avg_ms": 571.8079745572167,
+  "p95_ms": 350.0,
+  "p99_ms": 710.0,
+  "requests_per_second": 6.021282949704118,
+  "observed_peak_users": 20,
+  "p95_target_ms": 800
+}

@@ -1,0 +1,98 @@
+{
+  "event_count": 5960,
+  "alarm_total": 33,
+  "auto_analyze_enabled": true,
+  "completed_v11_jobs": 1,
+  "target": "https://logscope.example.invalid",
+  "planned_users": 20,
+  "planned_seconds": 3600,
+  "spawn_rate": 1,
+  "elapsed_seconds": 3601.94,
+  "locust_exit_code": 0,
+  "status": "PASS",
+  "wall_elapsed_seconds": 3601.93,
+  "watchdog_reason": null,
+  "max_allowed_elapsed_seconds": 3630,
+  "windows_idle_sleep_guard": true,
+  "requests": 40285,
+  "failures": 0,
+  "failure_pct": 0.0,
+  "avg_ms": 278.552009854729,
+  "p95_ms": 410.0,
+  "p99_ms": 840.0,
+  "requests_per_second": 11.189138529718969,
+  "observed_peak_users": 20,
+  "p95_target_ms": 800,
+  "max_ms": 5406.478700009757,
+  "history_span_seconds": 3600.0,
+  "max_history_gap_seconds": 2.0,
+  "full_load_span_seconds": 3580.0,
+  "timing_ok": true,
+  "max_response_guard_ms": 15000,
+  "endpoint_p95_ms": {
+    "/api/alarms": 450.0,
+    "/api/dashboard": 420.0,
+    "/api/data-quality": 370.0,
+    "/api/health": 310.0,
+    "/api/traffic/windows": 400.0
+  },
+  "endpoint_complete": true,
+  "block_metrics": [
+    {
+      "index": 1,
+      "start_s": 0,
+      "end_s": 600,
+      "requests": 6439,
+      "failures": 0,
+      "p95_ms": 575
+    },
+    {
+      "index": 2,
+      "start_s": 600,
+      "end_s": 1200,
+      "requests": 6691,
+      "failures": 0,
+      "p95_ms": 444
+    },
+    {
+      "index": 3,
+      "start_s": 1200,
+      "end_s": 1800,
+      "requests": 6640,
+      "failures": 0,
+      "p95_ms": 555
+    },
+    {
+      "index": 4,
+      "start_s": 1800,
+      "end_s": 2400,
+      "requests": 6871,
+      "failures": 0,
+      "p95_ms": 295
+    },
+    {
+      "index": 5,
+      "start_s": 2400,
+      "end_s": 3000,
+      "requests": 6829,
+      "failures": 0,
+      "p95_ms": 302
+    },
+    {
+      "index": 6,
+      "start_s": 3000,
+      "end_s": 3600,
+      "requests": 6807,
+      "failures": 0,
+      "p95_ms": 340
+    }
+  ],
+  "block_performance_ok": true,
+  "postflight_counts": {
+    "event_count": 5960,
+    "alarm_total": 33,
+    "auto_analyze_enabled": true,
+    "completed_v11_jobs": 1
+  },
+  "postflight_ok": true
+}

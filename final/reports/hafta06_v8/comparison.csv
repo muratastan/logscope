@@ -1,0 +1,7 @@
+model,f1,fpr,scope,both_targets
+"X → Y (HGB, tüm loglar)",0.00811131627538908,0.0012827560930914422,full Y transfer,False
+Y V7 B2,0.1372134038800705,0.0386803185437997,Y 4-host local,False
+Y V8 B2 davranış,0.2165396082181102,0.0312476298824421,Y 4-host local,False
+Y V8 B2 yanıt profili,0.9025080482808452,0.4202502844141069,Y 4-host local,False
+Y V8 B2+L (etiketli),0.9897610921501704,0.0003792188092529,Y 4-host local,True
+Y V7 HGB (etiketli),0.999613750482812,0.0003792188092529,Y 4-host local,True

@@ -1,0 +1,13 @@
+{
+  "source_file": "coverage.json",
+  "source_sha256": "fa8bd24833c73d41f0bc7e8dc1c3a209565384f3064880652423f5b131d18e2d",
+  "totals": {
+    "covered_lines": 1622,
+    "num_statements": 1857,
+    "percent_covered": 87.34518039849219,
+    "missing_lines": 235,
+    "excluded_lines": 0,
+    "percent_statements_covered": 87.34518039849219
+  },
+  "scope": "Original aggregate coverage report; not rerun by this tool."
+}

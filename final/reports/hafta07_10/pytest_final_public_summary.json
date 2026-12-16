@@ -1,0 +1,12 @@
+{
+  "source_file": "pytest_final.xml",
+  "source_sha256": "edfd7a21e3f038b1de6bd8e74e10efd81a26edc7c2d42c2c6737793fc2ab2fd3",
+  "counts": {
+    "tests": 145,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 145
+  },
+  "scope": "Aggregate counts from existing JUnit XML; no new test executed."
+}

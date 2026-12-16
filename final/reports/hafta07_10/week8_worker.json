@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "status": "DONE",
+  "storage": "postgresql",
+  "model_variant": "v11_live",
+  "accepted_events": 60,
+  "attempts": 1,
+  "note": "Dedicated QA workspace; no manual analysis request."
+}

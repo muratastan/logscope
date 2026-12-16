@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": {
+    "unauthenticated_denied": true,
+    "initial_accepted": true,
+    "duplicate_rejected": true,
+    "cross_workspace_same_source_uid": true,
+    "private_field_rejected": true,
+    "cross_workspace_batch_denied": true,
+    "foreign_origin_denied": true
+  },
+  "scope": "Selected runtime authentication, workspace isolation and privacy tests; not a full OWASP audit."
+}

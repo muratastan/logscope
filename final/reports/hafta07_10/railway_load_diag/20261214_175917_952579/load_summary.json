@@ -1,0 +1,96 @@
+{
+  "event_count": 120000,
+  "alarm_total": 74,
+  "auto_analyze_enabled": true,
+  "completed_v11_jobs": 8,
+  "target": "https://logscope.example.invalid",
+  "planned_users": 20,
+  "planned_seconds": 600,
+  "spawn_rate": 1,
+  "elapsed_seconds": 601.0,
+  "locust_exit_code": 0,
+  "status": "PASS",
+  "wall_elapsed_seconds": 601.0,
+  "watchdog_reason": null,
+  "max_allowed_elapsed_seconds": 630,
+  "windows_idle_sleep_guard": true,
+  "requests": 6633,
+  "failures": 0,
+  "failure_pct": 0.0,
+  "avg_ms": 275.09929639682946,
+  "p95_ms": 380.0,
+  "p99_ms": 690.0,
+  "requests_per_second": 11.061850210517079,
+  "observed_peak_users": 20,
+  "p95_target_ms": 800,
+  "max_ms": 2758.978899990325,
+  "history_span_seconds": 599.0,
+  "max_history_gap_seconds": 2.0,
+  "full_load_span_seconds": 579.0,
+  "timing_ok": true,
+  "max_response_guard_ms": 15000,
+  "diagnostic": {
+    "slow_or_failed_requests": 33,
+    "with_app_timing": 33,
+    "max_app_ms": 2263.68,
+    "max_client_ms": 2758.98,
+    "slowest": [
+      {
+        "path": "/api/data-quality",
+        "client_ms": 2758.98,
+        "app_ms": 569.59,
+        "status": 200,
+        "request_error": false
+      },
+      {
+        "path": "/api/data-quality",
+        "client_ms": 2635.89,
+        "app_ms": 569.44,
+        "status": 200,
+        "request_error": false
+      },
+      {
+        "path": "/api/traffic/windows",
+        "client_ms": 2486.3,
+        "app_ms": 2263.68,
+        "status": 200,
+        "request_error": false
+      },
+      {
+        "path": "/api/health",
+        "client_ms": 2440.74,
+        "app_ms": 21.86,
+        "status": 200,
+        "request_error": false
+      },
+      {
+        "path": "/api/health",
+        "client_ms": 2438.36,
+        "app_ms": 2153.21,
+        "status": 200,
+        "request_error": false
+      },
+      {
+        "path": "/api/traffic/windows",
+        "client_ms": 2416.49,
+        "app_ms": 278.46,
+        "status": 200,
+        "request_error": false
+      },
+      {
+        "path": "/api/dashboard",
+        "client_ms": 2362.04,
+        "app_ms": 274.54,
+        "status": 200,
+        "request_error": false
+      },
+      {
+        "path": "/api/dashboard",
+        "client_ms": 2246.37,
+        "app_ms": 298.61,
+        "status": 200,
+        "request_error": false
+      }
+    ]
+  }
+}

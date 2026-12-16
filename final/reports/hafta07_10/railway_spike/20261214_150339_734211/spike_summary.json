@@ -1,0 +1,77 @@
+{
+  "event_count": 5960,
+  "alarm_total": 33,
+  "auto_analyze_enabled": true,
+  "completed_v11_jobs": 1,
+  "target": "https://logscope.example.invalid",
+  "planned_users": 50,
+  "planned_seconds": 170,
+  "spawn_rate": 10,
+  "planned_profile": [
+    {
+      "seconds": 45,
+      "users": 5
+    },
+    {
+      "seconds": 65,
+      "users": 50
+    },
+    {
+      "seconds": 60,
+      "users": 5
+    }
+  ],
+  "elapsed_seconds": 56.88,
+  "locust_exit_code": 2,
+  "status": "INCOMPLETE",
+  "wall_elapsed_seconds": 56.87,
+  "watchdog_reason": null,
+  "max_allowed_elapsed_seconds": 200,
+  "windows_idle_sleep_guard": true,
+  "requests": 295,
+  "failures": 0,
+  "failure_pct": 0.0,
+  "avg_ms": 808.0955044067982,
+  "p95_ms": 3500.0,
+  "p99_ms": 3800.0,
+  "requests_per_second": 5.3319981816593875,
+  "observed_peak_users": 50,
+  "p95_target_ms": 800,
+  "max_ms": 4061.946200003149,
+  "history_span_seconds": 54.0,
+  "max_history_gap_seconds": 1.0,
+  "full_load_span_seconds": 1.0,
+  "timing_ok": false,
+  "max_response_guard_ms": 15000,
+  "endpoint_p95_ms": {
+    "/api/alarms": 2900.0,
+    "/api/dashboard": 3800.0,
+    "/api/data-quality": 3200.0,
+    "/api/health": 2700.0,
+    "/api/traffic/windows": 3500.0
+  },
+  "endpoint_complete": true,
+  "phase_spans_seconds": {
+    "baseline": 35.0,
+    "spike": 1.0,
+    "recovery": 0
+  },
+  "phase_metrics": {
+    "baseline": {
+      "requests": 96,
+      "failures": 0,
+      "p95_ms": 380
+    },
+    "spike": {
+      "requests": 51,
+      "failures": 0,
+      "p95_ms": 3849
+    },
+    "recovery": {
+      "requests": 0,
+      "failures": 0,
+      "p95_ms": null
+    }
+  },
+  "phase_performance_ok": false
+}
